@@ -39,3 +39,27 @@ def risk_markers(r):
 
 def suggested_action(overdue_flag):
     return np.where(overdue_flag == 1, "Earlier recall / home visit", "Home visit")
+
+
+# Recommended interventions (Module 5): rule -> who decides. Applied to High + Medium tier women.
+INTERVENTIONS = [
+    ("Earlier case-finding through BHWs and community outreach", "First visit at 16+ weeks",
+     lambda d: d.gest_wk_first_visit >= 16, "Municipal Health Officer, midwives"),
+    ("Outreach clinics or scheduled home visits", "Far from the RHU",
+     lambda d: d.travel_time_cat == "Far", "Public Health Nurse, RHU"),
+    ("Linkage to nutrition and supplementation programs", "Low BMI or anemia flag",
+     lambda d: (d.bmi_cat == "Under") | (d.anemia_flag == 1), "RHU, Municipal Nutrition office"),
+    ("Adolescent / advanced-age pregnancy counseling", "Age under 20 or 35+",
+     lambda d: (d.age < 20) | (d.age >= 35), "Midwives, Public Health Nurse"),
+    ("Recall of overdue prenatal contacts", "Next contact overdue",
+     lambda d: d.overdue_flag == 1, "RHU midwives, BHWs"),
+]
+
+
+def recommended_interventions(d):
+    """d = women in the current view. Counts High/Medium-tier women meeting each trigger."""
+    import pandas as pd
+    pool = d[d.tier.isin(["High", "Medium"])]
+    rows = [{"Recommended intervention": name, "Trigger": trig, "Women flagged": int(fn(pool).sum()),
+             "Decided by": who} for name, trig, fn, who in INTERVENTIONS]
+    return pd.DataFrame(rows).sort_values("Women flagged", ascending=False).reset_index(drop=True)
