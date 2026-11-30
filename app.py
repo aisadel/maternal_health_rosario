@@ -11,7 +11,7 @@ from sklearn.metrics import (average_precision_score, confusion_matrix, f1_score
 from sklearn.preprocessing import StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 from common import make_pdf, to_csv_bytes, suppress_small
-from rules import (PRED_NUM, PRED_CAT, LEAK, TARGET, priority_score, assign_tiers, risk_markers, suggested_action)
+from rules import (PRED_NUM, PRED_CAT, LEAK, TARGET, priority_score, assign_tiers, risk_markers, suggested_action, recommended_interventions)
 
 st.set_page_config(page_title="Prenatal Risk Prioritization Dashboard - Rosario RHU", layout="wide")
 
@@ -95,9 +95,14 @@ model_name = st.sidebar.selectbox("Model", ["Random Forest", "Decision Tree", "L
 best_k = int(val.loc[val.silhouette.idxmax(), "k"])
 k = st.sidebar.slider("k (clusters)", 2, 8, best_k)
 thr = st.sidebar.slider("Threshold", 0.05, 0.95, 0.40, 0.05)
+metric = st.sidebar.selectbox("Metric", ["Recall", "Precision", "F1", "PR-AUC", "ROC-AUC"])
 st.sidebar.subheader("FEATURES")
 visits_wk = st.sidebar.slider("Midwife visits / week", 5, 60, 25)
 fit_cap = st.sidebar.checkbox("Fit High tier to capacity", value=True)
+st.sidebar.markdown("**Leakage guard: excluded**")
+st.sidebar.markdown("<span style='background:#fff3c4;padding:2px 10px;border-radius:10px;font-size:12px'>visits</span> "
+                    "<span style='background:#fff3c4;padding:2px 10px;border-radius:10px;font-size:12px'>referral</span>", unsafe_allow_html=True)
+midwife_ok = st.sidebar.toggle("Midwife review: recognizable", value=False)
 
 # ------------------------------------------------------------------ scoring
 probs, test, train, imp = run_models(df)
@@ -108,14 +113,52 @@ df["priority"] = priority_score(df.p_high, df.cluster_risk, df.overdue_flag)
 df["tier"] = assign_tiers(df.priority, fit_cap, visits_wk)
 view = df[df.reg_year.isin(years) & df.barangay.isin(brgy) & df.age_group.isin(ages) & df.tier.isin(tiers)]
 
-st.title("Prenatal Risk Prioritization Dashboard - Rosario RHU")
-st.caption("SYNTHETIC demonstration data - not real RHU records. Output is a screening aid, not a diagnosis.  "
-           "User: authorized staff")
-t1, t2, t3, t4, t5, t6 = st.tabs(["1 Explore", "2 Mining", "3 Visuals", "4 Insights", "5 Decision", "6 Reports"])
+st.markdown("""
+<style>
+.block-container {padding-top: 0.5rem;}
+.topbar {background:#0b0b3b;color:#fff;padding:14px 24px;border-radius:6px;display:flex;justify-content:space-between;
+         font-size:12px;letter-spacing:1px;font-weight:700;margin-bottom:18px;}
+.ttl {text-align:center;margin:6px 0 16px 0;}
+.ttl small {color:#e87722;font-weight:700;letter-spacing:1px;}
+.ttl h1 {margin:0;font-size:2rem;letter-spacing:1px;color:#0b0b3b;}
+.card {background:#fff;border:1px solid #e6e6ee;border-radius:6px;padding:14px 16px;box-shadow:0 1px 4px rgba(0,0,0,.06);color:#222;}
+.card .k {font-size:11px;font-weight:700;color:#555;letter-spacing:.5px;} .card .v {font-size:13px;margin-bottom:8px;}
+.big {text-align:center;} .big .n {font-size:3rem;font-weight:700;color:#0b0b3b;line-height:1.1;}
+table.risk {width:100%;border-collapse:collapse;text-align:center;background:#fff;color:#222;}
+table.risk th {background:#0b0b3b;color:#fff;padding:12px;font-size:12px;letter-spacing:1px;}
+table.risk td {padding:12px;font-size:1.4rem;border:1px solid #eee;}
+.dot {display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;}
+</style>
+<div class="topbar"><span style="font-size:18px;letter-spacing:0">Prenatal Risk Prioritization Dashboard &ndash; Rosario RHU</span><span style="font-weight:400">[User: authorized staff] &nbsp; [Export report]</span></div>
+""", unsafe_allow_html=True)
+st.caption("SYNTHETIC demonstration data - not real RHU records. Output is a screening aid, not a diagnosis.")
+
+bhw = view[view.tier == "High"].sort_values("priority", ascending=False)[["pseudo_id", "purok", "next_contact_days"]]
+st.sidebar.download_button("Print BHW list", to_csv_bytes(bhw), "bhw_followup_list.csv", "text/csv")
+n_hi, n_me, n_lo = (int((view.tier == t).sum()) for t in ["High", "Medium", "Low"])
+n_all = max(len(view), 1)
+
+t1, t2, t3, t4, t5, t6 = st.tabs(["1 Data Exploration", "2 Data Mining Analysis", "3 Interactive Visualization",
+                                  "4 Interpretation and Insights", "5 Decision Support", "6 Reporting"])
 
 # ------------------------------------------------------------------ 1 EXPLORE
 with t1:
     st.subheader("Data Exploration")
+    h1, h2, h3 = st.columns([1.2, 0.7, 2])
+    h1.markdown(f"""<div class="card"><div class="k">FACILITY</div><div class="v">Rosario RHU, Agusan del Sur</div>
+    <div class="k">YEARS</div><div class="v">{min(years) if years else '-'} - {max(years) if years else '-'}</div>
+    <div class="k">BARANGAYS</div><div class="v">{len(brgy)} selected</div></div>""", unsafe_allow_html=True)
+    h2.markdown(f"""<div class="card big"><div class="n">{len(view)}</div><div class="k">TOTAL PREGNANCIES</div></div>""", unsafe_allow_html=True)
+    h3.markdown(f"""<table class="risk"><tr><th><span class="dot" style="background:#3cc8b4"></span>LOW RISK</th>
+    <th><span class="dot" style="background:#ffb400"></span>MEDIUM RISK</th><th><span class="dot" style="background:#ff5a5f"></span>HIGH RISK</th></tr>
+    <tr><td>{n_lo}</td><td>{n_me}</td><td>{n_hi}</td></tr>
+    <tr><td>{n_lo / n_all:.0%}</td><td>{n_me / n_all:.0%}</td><td>{n_hi / n_all:.0%}</td></tr></table>""", unsafe_allow_html=True)
+    RISK_COLORS = {"Low": "#3cc8b4", "Medium": "#ffb400", "High": "#ff5a5f"}
+    hero_df = view.groupby(["tier", "barangay"]).size().reset_index(name="Women")
+    hero_df["tier"] = pd.Categorical(hero_df.tier, ["Low", "Medium", "High"], ordered=True)
+    hero_fig = px.bar(hero_df.sort_values(["tier", "barangay"]), x="barangay", y="Women", color="tier", barmode="group",
+                      color_discrete_map=RISK_COLORS, title="Pregnant women by risk tier and barangay")
+    st.plotly_chart(hero_fig)
     c1, c2 = st.columns(2)
     c1.plotly_chart(px.histogram(df, x="reg_year", color="barangay", title="Records by year and barangay"))
     miss = pd.DataFrame({"attribute": df.columns, "completeness_%": (100 * (1 - df.isna().mean())).round(1).values})
@@ -124,6 +167,15 @@ with t1:
     c3.plotly_chart(px.histogram(df, x="age_group", title="Age group"))
     c4.plotly_chart(px.histogram(df, x="bmi_cat", title="BMI category"))
     c5.plotly_chart(px.histogram(df, x="bp_cat", title="BP category"))
+
+    st.markdown("**Summary statistics (numeric attributes)**")
+    st.dataframe(df[["age", "parity", "gravidity", "gest_wk_first_visit", "bmi", "visits_done"]].describe().T.round(2))
+    st.markdown("**Trends by registration year**")
+    yr = df.groupby("reg_year").agg(registrations=("pseudo_id", "count"), high_risk_rate=(TARGET, "mean"),
+                                    mean_first_visit_wk=("gest_wk_first_visit", "mean")).reset_index()
+    tc1, tc2 = st.columns(2)
+    tc1.plotly_chart(px.line(yr, x="reg_year", y="registrations", markers=True, title="Registrations per year"))
+    tc2.plotly_chart(px.line(yr, x="reg_year", y="high_risk_rate", markers=True, title="Observed high-risk rate per year"))
 
 # ------------------------------------------------------------------ 2 MINING  (Wireframe 2)
 with t2:
@@ -147,7 +199,7 @@ with t2:
     fig.update_layout(title="Elbow and silhouette by k (k = 2 ... 8)", yaxis2=dict(overlaying="y", side="right"))
     a.plotly_chart(fig)
     g = go.Figure(go.Indicator(mode="gauge+number", value=rec, title={"text": "Hold-out recall vs 0.70 target"},
-                               gauge={"axis": {"range": [0, 1]}, "threshold": {"line": {"color": "red", "width": 4}, "value": 0.70}}))
+                               gauge={"axis": {"range": [0, 1]}, "bar": {"color": "#1f3a5f"}, "steps": [{"range": [0, 0.5], "color": "#fca5a5"}, {"range": [0.5, 0.7], "color": "#fcd34d"}, {"range": [0.7, 1], "color": "#86efac"}], "threshold": {"line": {"color": "red", "width": 4}, "value": 0.70}}))
     b.plotly_chart(g)
     if rec < 0.70:
         b.warning("Recall is below the 0.70 target - the high-risk class is being missed. Lower the threshold.")
@@ -169,6 +221,7 @@ with t2:
                              "ROC-AUC": roc_auc_score(y[test], p[test])} for n, p in probs.items()}).T.round(3)
     st.markdown("**Model comparison (temporal hold-out: 2025)**")
     st.dataframe(comp)
+    st.plotly_chart(px.bar(x=comp.index, y=comp[metric], labels={"x": "Model", "y": metric}, title=f"{metric} by model (hold-out)"))
     cm = confusion_matrix(y[test], pred)
     c1, c2 = st.columns(2)
     c1.plotly_chart(px.imshow(cm, text_auto=True, x=["Pred low", "Pred high"], y=["Actual low", "Actual high"],
@@ -176,7 +229,7 @@ with t2:
     c2.plotly_chart(px.bar(imp[::-1], orientation="h", title="Feature importance (Random Forest)"))
     st.markdown("**Leakage guard - fields excluded from the classifier**")
     st.code(", ".join(LEAK))
-    st.checkbox("Midwife review: profiles recognizable")
+    st.caption("Midwife review toggle is in the sidebar." + (" Profiles marked recognizable." if midwife_ok else ""))
 
 # ------------------------------------------------------------------ 3 VISUALS
 with t3:
@@ -195,6 +248,8 @@ with t4:
     for _, r in prof.iterrows():
         st.markdown(f"- **Profile {int(r.cluster)}** ({int(r.Size)} women): {r['Typical features']}; "
                     f"observed high-risk rate {r.High_risk_rate:.0%}.")
+    st.markdown(f"**Predictions:** {model_name} flags {int((df.p_high >= thr).sum())} of {len(df)} women as likely high-risk at threshold {thr:.2f}; "
+                f"{n_hi} are High tier on the priority score.")
     st.caption("Model limits: synthetic data, small sample, associations only.")
 
 # ------------------------------------------------------------------ 5 DECISION  (Wireframe 1)
@@ -209,10 +264,14 @@ with t5:
     heat = view.assign(high=(view.tier == "High").astype(int)).pivot_table(index="purok", columns="barangay", values="high", aggfunc="mean")
     a.plotly_chart(px.imshow(heat, color_continuous_scale="Reds", title="Purok risk heat grid (share High tier)"))
     cal = view[view.tier != "Low"].copy()
-    cal["day"] = cal.purok.str[-1].astype(int).map({1: "Mon", 2: "Tue", 3: "Wed", 4: "Thu", 5: "Fri"})
-    calc = cal.groupby(["day", "tier"]).size().reset_index(name="women")
-    b.plotly_chart(px.bar(calc, x="day", y="women", color="tier", title="Suggested weekly visit calendar",
-                          category_orders={"day": ["Mon", "Tue", "Wed", "Thu", "Fri"]}))
+    cal["week"] = (cal.next_contact_days.clip(lower=0) // 7).clip(upper=3).astype(int)
+    cal["dow"] = cal.pseudo_id.str[-4:].astype(int) % 6          # clinic / home-visit days Mon-Sat
+    grid = np.zeros((4, 7), int)
+    for w_, d_ in zip(cal.week, cal.dow):
+        grid[w_, d_] += 1
+    b.plotly_chart(px.imshow(grid, text_auto=True, x=["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+                             y=["Week 1", "Week 2", "Week 3", "Week 4"], color_continuous_scale="YlOrBr",
+                             title="Suggested weekly visit calendar (women per day)"))
     act = view.sort_values("priority", ascending=False).head(25).copy()
     act["Risk markers"] = act.apply(risk_markers, axis=1)
     act["Suggested action"] = suggested_action(act.overdue_flag)
@@ -220,6 +279,10 @@ with t5:
     st.dataframe(act[["pseudo_id", "purok", "tier", "priority", "Risk markers", "next_contact_days", "Suggested action"]]
                  .rename(columns={"pseudo_id": "Pseudo-ID", "priority": "Score", "next_contact_days": "Next contact due (days)"}))
     st.caption("Negative days = overdue. Priority = 0.5 x P(high risk) + 0.3 x cluster risk + 0.2 x overdue flag.")
+
+    st.markdown("**Recommended interventions (High + Medium tier women in view)**")
+    st.dataframe(recommended_interventions(view))
+    st.caption("Options for the RHU to evaluate - decisions stay with the Municipal Health Officer and midwives.")
 
 # ------------------------------------------------------------------ 6 REPORTS
 with t6:
