@@ -1,0 +1,1001 @@
+pseudo_id,reg_year,barangay,purok,age,age_group,parity,gravidity,gest_wk_first_visit,bmi,bmi_cat,bp_cat,anemia_flag,tetanus_status,prev_complication,travel_time_cat,visits_done,overdue_flag,next_contact_days,delivery_type,birth_attendant,birth_weight_cat,preterm_flag,referral_flag,high_risk_outcome
+M-0001,2022,Sagmone,Purok 4,20,20-24,1,3,14,20.9,Normal,Normal,0,Complete,0,Far,7,0,25,Vaginal,Nurse,Low,0,0,0
+M-0002,2023,Maligaya,Purok 2,15,15-19,1,2,16,14.5,Under,Normal,1,None,0,Mid,4,1,-5,Vaginal,Midwife,Normal,0,0,1
+M-0003,2024,Tagbayagan,Purok 3,19,15-19,2,4,9,15.6,Under,Normal,1,Partial,0,Near,8,0,4,Vaginal,Midwife,Normal,0,0,0
+M-0004,2025,Del Monte,Purok 5,35,35+,4,6,9,28.4,Over,High,1,Complete,0,Mid,8,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0005,2023,Sagmone,Purok 5,18,15-19,1,2,19,17.6,Under,Normal,0,Complete,0,Near,8,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0006,2025,Bayugan Road,Purok 1,29,25-29,2,4,15,27.0,Over,Normal,0,Complete,0,Far,5,0,8,Vaginal,Nurse,Normal,0,0,0
+M-0007,2023,Maligaya,Purok 3,35,35+,4,5,10,25.0,Over,Normal,0,Complete,0,Far,7,0,7,Vaginal,Doctor,Normal,0,0,0
+M-0008,2025,Wawa,Purok 2,18,15-19,0,1,12,17.6,Under,Normal,1,Complete,0,Near,5,0,3,Vaginal,Midwife,Normal,0,1,1
+M-0009,2025,Tagbayagan,Purok 4,43,35+,4,6,12,23.9,Normal,Normal,0,Complete,0,Mid,8,0,34,Cesarean,Midwife,Normal,0,0,0
+M-0010,2023,Libertad,Purok 5,20,20-24,1,2,12,24.0,Normal,Elevated,0,Complete,0,Mid,10,0,30,Vaginal,Doctor,Low,0,0,0
+M-0011,2025,Del Monte,Purok 2,17,15-19,0,2,14,16.4,Under,Normal,1,Complete,0,Mid,4,0,4,Vaginal,Nurse,Normal,0,0,1
+M-0012,2025,Tagbayagan,Purok 1,36,35+,3,5,23,28.2,Over,Normal,0,Complete,0,Near,10,0,8,Vaginal,Midwife,Normal,0,0,0
+M-0013,2022,Sagmone,Purok 1,32,30-34,2,3,13,26.5,Over,High,0,None,0,Near,8,0,16,Vaginal,Doctor,Normal,0,0,0
+M-0014,2022,Del Monte,Purok 1,38,35+,6,7,15,26.6,Over,Normal,0,Complete,0,Mid,9,1,-20,Vaginal,Midwife,Normal,0,0,0
+M-0015,2021,Del Monte,Purok 2,19,15-19,0,2,5,18.2,Under,Normal,1,Complete,0,Near,7,1,-2,Vaginal,Nurse,Normal,0,0,0
+M-0016,2025,Maligaya,Purok 5,26,25-29,2,3,10,20.7,Normal,Normal,0,Complete,0,Far,8,1,-4,Cesarean,Doctor,Normal,0,1,0
+M-0017,2023,Poblacion,Purok 2,21,20-24,0,1,18,17.3,Under,Normal,1,Partial,0,Far,6,0,28,Cesarean,Midwife,Normal,0,0,0
+M-0018,2023,Sagmone,Purok 3,33,30-34,6,7,14,24.9,Normal,Normal,0,Complete,0,Near,7,0,21,Vaginal,Doctor,Low,0,0,0
+M-0019,2022,Wawa,Purok 4,34,30-34,1,2,5,28.0,Over,High,1,Complete,0,Near,7,0,10,Vaginal,Doctor,Normal,0,0,0
+M-0020,2022,Poblacion,Purok 4,27,25-29,1,3,15,27.5,Over,Normal,1,Partial,0,Near,5,0,21,Vaginal,Doctor,Normal,0,1,1
+M-0021,2023,Tagbayagan,Purok 2,26,25-29,0,1,21,20.8,Normal,Normal,1,Partial,0,Near,9,0,17,Vaginal,Midwife,Low,0,0,0
+M-0022,2023,Tagbayagan,Purok 1,37,35+,0,2,5,24.6,Normal,Normal,0,Complete,1,Mid,8,0,33,Vaginal,Doctor,Normal,0,0,0
+M-0023,2021,Bayugan Road,Purok 1,23,20-24,1,3,19,21.4,Normal,Normal,0,Complete,0,Near,8,1,-21,Vaginal,Nurse,Normal,0,0,0
+M-0024,2024,Libertad,Purok 2,25,25-29,0,2,5,21.2,Normal,Normal,0,None,0,Near,7,0,26,Vaginal,Midwife,Normal,0,0,0
+M-0025,2022,Maligaya,Purok 1,34,30-34,5,7,16,21.6,Normal,Normal,0,Complete,0,Near,7,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0026,2022,Tagbayagan,Purok 3,22,20-24,0,2,12,22.1,Normal,Normal,0,Complete,0,Far,6,0,23,Vaginal,Nurse,Normal,0,0,0
+M-0027,2021,Libertad,Purok 4,17,15-19,1,2,5,17.2,Under,Normal,1,Complete,0,Near,7,0,15,Vaginal,Doctor,Normal,0,0,1
+M-0028,2021,Bayugan Road,Purok 4,15,15-19,0,1,14,16.9,Under,Normal,1,Complete,0,Mid,7,0,15,Vaginal,Midwife,Normal,0,1,1
+M-0029,2022,Poblacion,Purok 5,26,25-29,3,5,17,22.4,Normal,Normal,1,Partial,0,Near,9,0,26,Vaginal,Nurse,Normal,0,1,0
+M-0030,2024,Wawa,Purok 2,15,15-19,0,1,14,18.8,Normal,Normal,0,Partial,0,Mid,8,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0031,2025,Del Monte,Purok 4,21,20-24,1,3,15,18.8,Normal,Normal,1,Complete,0,Far,7,0,2,Vaginal,Nurse,Normal,0,0,0
+M-0032,2025,Wawa,Purok 5,27,25-29,1,2,10,29.5,Over,Normal,0,Partial,0,Mid,8,0,13,Vaginal,Midwife,Normal,0,0,0
+M-0033,2022,Libertad,Purok 1,29,25-29,2,4,5,28.1,Over,High,0,Complete,0,Far,4,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0034,2024,Tagbayagan,Purok 4,23,20-24,3,5,15,21.0,Normal,Elevated,0,Partial,1,Mid,5,0,33,Vaginal,Hilot,Normal,0,1,1
+M-0035,2022,Tagbayagan,Purok 1,35,35+,2,3,20,26.6,Over,Normal,0,Complete,0,Mid,7,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0036,2021,Maligaya,Purok 3,32,30-34,7,9,17,27.4,Over,High,0,Complete,0,Far,5,0,22,Vaginal,Midwife,Normal,0,1,0
+M-0037,2023,Bayugan Road,Purok 5,18,15-19,0,1,5,17.5,Under,Normal,0,Partial,0,Far,3,1,-22,Vaginal,Nurse,Normal,0,0,1
+M-0038,2024,Del Monte,Purok 3,27,25-29,1,2,5,20.6,Normal,Normal,0,Complete,0,Near,8,0,27,Vaginal,Nurse,Normal,0,0,0
+M-0039,2024,Del Monte,Purok 3,29,25-29,2,4,8,24.2,Normal,Elevated,1,Complete,0,Far,5,0,20,Vaginal,Nurse,Normal,0,0,0
+M-0040,2021,Poblacion,Purok 4,18,15-19,0,2,5,15.8,Under,Normal,1,Complete,0,Near,7,0,1,Vaginal,Midwife,Normal,0,0,0
+M-0041,2024,Sagmone,Purok 3,31,30-34,2,4,12,19.0,Normal,Normal,0,Partial,0,Mid,10,0,33,Vaginal,Midwife,Normal,0,1,0
+M-0042,2022,Maligaya,Purok 4,36,35+,4,5,14,25.5,Over,Normal,0,Complete,0,Near,5,0,29,Vaginal,Doctor,Normal,0,1,0
+M-0043,2022,Libertad,Purok 5,25,25-29,3,4,6,21.1,Normal,Normal,0,Partial,1,Near,8,0,2,Vaginal,Nurse,Normal,0,0,0
+M-0044,2021,Libertad,Purok 1,20,20-24,0,1,15,16.0,Under,Normal,0,Partial,0,Mid,4,0,14,Vaginal,Midwife,Normal,0,1,1
+M-0045,2022,Wawa,Purok 3,21,20-24,1,3,15,15.5,Under,Normal,1,Partial,0,Far,3,1,-27,Vaginal,Midwife,Normal,0,0,1
+M-0046,2023,Libertad,Purok 5,25,25-29,7,8,10,29.3,Over,High,1,Complete,0,Near,8,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0047,2021,Bayugan Road,Purok 2,15,15-19,1,3,11,20.0,Normal,Normal,0,Partial,0,Far,3,0,5,Vaginal,Midwife,Normal,0,0,1
+M-0048,2022,Wawa,Purok 3,37,35+,2,4,5,23.3,Normal,Normal,0,Complete,0,Far,7,0,1,Vaginal,Doctor,Normal,0,0,0
+M-0049,2023,Del Monte,Purok 4,34,30-34,4,5,11,23.6,Normal,Normal,0,None,0,Mid,10,0,34,Vaginal,Midwife,Normal,0,1,0
+M-0050,2021,Bayugan Road,Purok 5,29,25-29,2,4,12,23.9,Normal,Normal,0,Partial,0,Near,9,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0051,2025,Wawa,Purok 2,24,20-24,1,2,13,18.7,Normal,Normal,0,Complete,0,Mid,10,0,25,Vaginal,Doctor,Normal,0,0,0
+M-0052,2022,Bayugan Road,Purok 5,19,15-19,1,2,14,25.5,Over,Normal,0,Partial,0,Far,4,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0053,2024,Poblacion,Purok 4,15,15-19,0,1,13,21.9,Normal,Normal,1,Complete,1,Mid,8,0,24,Vaginal,Nurse,Low,0,0,0
+M-0054,2024,Del Monte,Purok 1,27,25-29,6,8,11,19.1,Normal,Normal,0,Complete,1,Mid,9,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0055,2024,Tagbayagan,Purok 5,30,30-34,3,5,13,28.3,Over,Normal,0,Complete,0,Mid,9,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0056,2022,Maligaya,Purok 2,24,20-24,0,2,17,20.7,Normal,Normal,0,Partial,0,Mid,10,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0057,2021,Del Monte,Purok 2,24,20-24,1,3,12,21.5,Normal,Normal,0,Partial,0,Mid,10,0,2,Vaginal,Doctor,Normal,0,1,0
+M-0058,2021,Maligaya,Purok 3,28,25-29,1,3,13,21.2,Normal,Normal,0,None,0,Mid,9,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0059,2022,Libertad,Purok 3,29,25-29,2,4,11,23.5,Normal,Normal,0,Complete,0,Near,10,0,10,Vaginal,Hilot,Normal,0,1,0
+M-0060,2023,Del Monte,Purok 3,18,15-19,3,5,9,17.3,Under,Normal,0,Partial,0,Far,7,0,10,Vaginal,Midwife,Low,0,1,0
+M-0061,2024,Bayugan Road,Purok 1,29,25-29,2,3,14,22.4,Normal,Normal,0,Partial,0,Far,6,0,16,Vaginal,Midwife,Normal,0,1,0
+M-0062,2024,Maligaya,Purok 5,27,25-29,3,4,10,21.7,Normal,Normal,0,Partial,0,Near,8,0,4,Vaginal,Nurse,Normal,0,0,0
+M-0063,2025,Sagmone,Purok 2,38,35+,5,7,14,24.9,Normal,Normal,0,Complete,0,Near,7,0,14,Vaginal,Nurse,Normal,0,1,0
+M-0064,2025,Libertad,Purok 1,32,30-34,3,5,12,26.4,Over,Normal,1,Complete,0,Mid,8,0,16,Vaginal,Doctor,Normal,0,0,0
+M-0065,2022,Wawa,Purok 3,28,25-29,0,2,11,19.0,Normal,Normal,0,Partial,0,Near,5,0,6,Cesarean,Midwife,Normal,0,0,0
+M-0066,2023,Del Monte,Purok 4,21,20-24,1,3,11,25.6,Over,Normal,1,Complete,0,Mid,5,0,15,Vaginal,Midwife,Normal,0,1,1
+M-0067,2025,Maligaya,Purok 1,37,35+,2,4,10,27.3,Over,Normal,0,Complete,0,Far,6,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0068,2024,Tagbayagan,Purok 5,22,20-24,1,3,5,21.8,Normal,Elevated,1,Complete,0,Mid,10,0,14,Vaginal,Doctor,Normal,0,1,0
+M-0069,2023,Libertad,Purok 4,33,30-34,3,5,14,27.8,Over,Normal,0,Complete,0,Mid,10,0,0,Vaginal,Doctor,Normal,0,0,0
+M-0070,2025,Libertad,Purok 5,20,20-24,2,3,13,23.0,Normal,High,1,Complete,0,Near,6,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0071,2021,Poblacion,Purok 4,28,25-29,2,4,16,31.7,Over,High,0,Complete,0,Near,10,0,20,Cesarean,Doctor,Normal,0,0,0
+M-0072,2024,Bayugan Road,Purok 1,41,35+,3,5,10,25.0,Over,Normal,0,Partial,0,Far,7,1,-22,Vaginal,Doctor,Normal,0,1,0
+M-0073,2025,Tagbayagan,Purok 2,24,20-24,1,3,21,19.3,Normal,Normal,0,None,0,Near,8,0,0,Cesarean,Midwife,Normal,0,0,0
+M-0074,2023,Tagbayagan,Purok 5,28,25-29,2,4,10,19.5,Normal,Normal,1,Complete,1,Mid,3,1,-27,Vaginal,Midwife,Normal,0,0,1
+M-0075,2024,Del Monte,Purok 3,19,15-19,0,1,8,16.8,Under,Normal,0,Complete,0,Far,3,0,2,Vaginal,Nurse,Normal,0,0,1
+M-0076,2021,Tagbayagan,Purok 1,36,35+,5,6,8,23.5,Normal,Elevated,0,Partial,0,Far,8,1,-29,Vaginal,Midwife,Normal,0,0,0
+M-0077,2024,Tagbayagan,Purok 1,35,35+,2,4,5,25.4,Over,High,0,Complete,1,Near,6,0,10,Cesarean,Midwife,Normal,0,0,1
+M-0078,2022,Del Monte,Purok 3,24,20-24,0,2,19,23.5,Normal,Elevated,0,None,0,Near,8,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0079,2025,Wawa,Purok 3,15,15-19,0,1,18,15.5,Under,Normal,1,Complete,0,Far,7,0,24,Vaginal,Doctor,Normal,0,0,0
+M-0080,2022,Bayugan Road,Purok 2,33,30-34,7,8,15,26.7,Over,Normal,0,Complete,0,Mid,6,0,22,Vaginal,Doctor,Normal,0,0,0
+M-0081,2022,Maligaya,Purok 1,20,20-24,0,2,8,20.8,Normal,Normal,0,Complete,1,Far,6,0,2,Vaginal,Doctor,Normal,0,0,0
+M-0082,2022,Libertad,Purok 4,20,20-24,1,2,20,17.1,Under,Normal,1,Complete,1,Near,8,1,-8,Cesarean,Midwife,Normal,1,1,1
+M-0083,2024,Libertad,Purok 3,26,25-29,1,3,10,29.3,Over,Normal,0,Partial,0,Mid,10,0,9,Vaginal,Doctor,Normal,0,1,0
+M-0084,2025,Maligaya,Purok 1,23,20-24,2,3,11,19.8,Normal,Normal,0,Complete,0,Near,8,0,26,Vaginal,Midwife,Normal,0,0,0
+M-0085,2022,Tagbayagan,Purok 1,34,30-34,5,6,18,25.1,Over,High,1,Partial,0,Mid,10,0,29,Vaginal,Nurse,Normal,0,1,0
+M-0086,2022,Maligaya,Purok 2,24,20-24,1,3,15,21.1,Normal,Normal,0,Partial,0,Mid,6,0,18,Vaginal,Hilot,Normal,0,1,0
+M-0087,2024,Tagbayagan,Purok 3,15,15-19,0,2,22,15.5,Under,Elevated,1,Partial,0,Mid,6,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0088,2023,Poblacion,Purok 2,34,30-34,2,4,13,23.5,Normal,High,0,None,0,Near,10,0,19,Vaginal,Midwife,Normal,1,0,0
+M-0089,2023,Tagbayagan,Purok 1,23,20-24,0,2,10,21.2,Normal,Normal,0,Complete,0,Near,9,0,8,Vaginal,Doctor,Normal,0,0,0
+M-0090,2025,Tagbayagan,Purok 5,27,25-29,0,1,9,21.4,Normal,Elevated,0,Complete,0,Near,8,0,29,Cesarean,Midwife,Normal,1,0,0
+M-0091,2023,Tagbayagan,Purok 4,34,30-34,2,4,5,30.2,Over,High,0,Partial,0,Near,8,0,26,Cesarean,Midwife,Normal,0,0,0
+M-0092,2024,Libertad,Purok 3,25,25-29,2,4,11,20.6,Normal,Normal,1,Complete,0,Near,5,1,-2,Cesarean,Nurse,Normal,0,0,1
+M-0093,2025,Del Monte,Purok 2,24,20-24,3,5,17,25.1,Over,Elevated,0,Complete,1,Mid,8,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0094,2022,Libertad,Purok 4,25,25-29,4,5,15,19.6,Normal,Normal,0,Complete,0,Near,8,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0095,2025,Bayugan Road,Purok 5,28,25-29,5,7,12,31.4,Over,Normal,0,Complete,0,Near,8,0,1,Cesarean,Doctor,Normal,0,0,0
+M-0096,2025,Tagbayagan,Purok 4,21,20-24,1,2,8,20.2,Normal,Normal,1,None,0,Near,6,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0097,2023,Sagmone,Purok 2,28,25-29,1,3,13,28.5,Over,High,0,Complete,0,Far,5,0,21,Vaginal,Doctor,Normal,0,1,1
+M-0098,2022,Del Monte,Purok 2,23,20-24,1,3,17,21.1,Normal,Normal,0,Partial,1,Mid,7,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0099,2021,Sagmone,Purok 5,27,25-29,1,2,14,27.9,Over,Normal,0,None,0,Near,6,0,22,Vaginal,Doctor,Low,0,1,0
+M-0100,2021,Sagmone,Purok 1,19,15-19,1,3,13,18.9,Normal,Normal,0,Complete,0,Far,9,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0101,2025,Poblacion,Purok 2,27,25-29,0,2,8,24.7,Normal,Normal,0,Partial,0,Mid,10,0,12,Vaginal,Nurse,Normal,0,0,0
+M-0102,2023,Maligaya,Purok 1,20,20-24,0,2,16,24.1,Normal,Normal,0,Complete,0,Mid,10,0,4,Vaginal,Midwife,Normal,0,0,0
+M-0103,2024,Maligaya,Purok 4,25,25-29,1,3,5,21.3,Normal,Normal,0,Complete,0,Near,9,0,1,Vaginal,Midwife,Normal,0,0,0
+M-0104,2022,Poblacion,Purok 3,24,20-24,1,3,14,22.3,Normal,Normal,0,Complete,0,Mid,8,0,15,Vaginal,Doctor,Normal,0,0,0
+M-0105,2022,Del Monte,Purok 1,32,30-34,3,4,24,27.1,Over,Normal,0,Complete,0,Near,8,0,0,Vaginal,Midwife,Normal,0,0,0
+M-0106,2025,Libertad,Purok 5,31,30-34,4,6,5,26.7,Over,Normal,0,Complete,0,Near,9,0,18,Vaginal,Doctor,Normal,0,1,0
+M-0107,2024,Libertad,Purok 3,31,30-34,6,8,11,21.9,Normal,Normal,0,Complete,0,Near,7,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0108,2022,Del Monte,Purok 2,21,20-24,2,3,12,21.2,Normal,Normal,0,Complete,0,Mid,10,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0109,2021,Tagbayagan,Purok 5,25,25-29,1,2,10,22.4,Normal,Normal,0,Complete,0,Near,5,1,-9,Vaginal,Midwife,Normal,0,0,0
+M-0110,2025,Sagmone,Purok 4,39,35+,4,5,17,20.6,Normal,Normal,0,Partial,0,Mid,8,0,23,Cesarean,Midwife,Normal,0,0,0
+M-0111,2021,Poblacion,Purok 1,15,15-19,0,2,14,17.4,Under,Normal,0,Complete,0,Mid,7,0,1,Vaginal,Midwife,Normal,0,1,1
+M-0112,2021,Tagbayagan,Purok 5,20,20-24,0,1,13,20.2,Normal,Normal,1,Partial,0,Far,3,0,16,Vaginal,Midwife,Normal,0,0,1
+M-0113,2022,Sagmone,Purok 1,29,25-29,0,2,16,24.0,Normal,Normal,0,None,0,Far,6,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0114,2025,Libertad,Purok 5,25,25-29,1,3,12,20.9,Normal,Normal,0,Partial,0,Near,9,0,10,Cesarean,Nurse,Low,0,0,0
+M-0115,2024,Sagmone,Purok 2,33,30-34,3,4,26,26.0,Over,High,0,Complete,0,Mid,10,0,27,Vaginal,Doctor,Normal,0,0,0
+M-0116,2021,Sagmone,Purok 2,23,20-24,3,5,13,22.8,Normal,Normal,0,Partial,0,Near,6,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0117,2025,Poblacion,Purok 1,31,30-34,3,5,13,24.3,Normal,Normal,0,Partial,0,Mid,6,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0118,2025,Sagmone,Purok 5,31,30-34,2,4,5,26.0,Over,Normal,0,None,0,Far,5,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0119,2024,Tagbayagan,Purok 3,17,15-19,0,2,10,21.6,Normal,Normal,0,None,0,Near,6,1,-4,Vaginal,Midwife,Normal,0,0,0
+M-0120,2021,Bayugan Road,Purok 4,22,20-24,0,1,17,20.8,Normal,Normal,0,Complete,0,Far,4,0,30,Cesarean,Midwife,Low,0,0,0
+M-0121,2021,Sagmone,Purok 5,22,20-24,2,3,6,18.9,Normal,Normal,0,Partial,0,Near,6,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0122,2025,Poblacion,Purok 3,24,20-24,1,2,5,23.7,Normal,Normal,0,Partial,0,Mid,10,0,28,Vaginal,Hilot,Normal,0,0,0
+M-0123,2025,Bayugan Road,Purok 2,27,25-29,0,1,12,28.3,Over,Normal,0,Complete,0,Near,5,0,28,Vaginal,Doctor,Normal,0,0,1
+M-0124,2025,Del Monte,Purok 4,26,25-29,1,3,18,27.9,Over,Normal,0,Complete,0,Near,8,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0125,2023,Wawa,Purok 3,18,15-19,0,1,12,15.0,Under,Normal,1,Partial,0,Near,4,0,19,Vaginal,Midwife,Normal,0,0,1
+M-0126,2023,Maligaya,Purok 2,34,30-34,3,5,10,25.1,Over,Elevated,0,Partial,0,Far,8,1,-6,Vaginal,Midwife,Normal,0,0,0
+M-0127,2021,Bayugan Road,Purok 5,20,20-24,0,2,5,18.7,Normal,Normal,1,Complete,0,Far,10,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0128,2021,Del Monte,Purok 5,20,20-24,0,1,14,20.7,Normal,Normal,1,Complete,0,Near,7,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0129,2022,Wawa,Purok 2,26,25-29,1,3,15,23.8,Normal,Normal,0,Complete,0,Near,10,0,13,Vaginal,Midwife,Normal,0,1,0
+M-0130,2024,Tagbayagan,Purok 4,26,25-29,1,2,5,20.9,Normal,Normal,0,Complete,0,Mid,9,1,-6,Vaginal,Midwife,Normal,0,0,0
+M-0131,2023,Poblacion,Purok 5,30,30-34,0,2,17,20.2,Normal,Normal,1,None,0,Far,7,0,30,Cesarean,Midwife,Normal,0,0,0
+M-0132,2024,Maligaya,Purok 4,28,25-29,2,3,15,26.0,Over,High,0,None,0,Far,7,0,28,Vaginal,Doctor,Normal,0,0,0
+M-0133,2023,Tagbayagan,Purok 1,25,25-29,0,1,17,24.7,Normal,Normal,0,Complete,0,Near,9,0,26,Vaginal,Midwife,Normal,0,1,0
+M-0134,2023,Poblacion,Purok 5,29,25-29,4,5,15,20.6,Normal,Normal,0,Complete,0,Near,10,0,22,Vaginal,Hilot,Normal,0,0,0
+M-0135,2025,Tagbayagan,Purok 1,23,20-24,1,3,15,20.2,Normal,Normal,0,Partial,0,Near,9,1,-8,Vaginal,Midwife,Normal,0,1,0
+M-0136,2024,Bayugan Road,Purok 4,31,30-34,4,5,14,24.9,Normal,High,0,Partial,0,Near,7,0,13,Cesarean,Midwife,Normal,0,1,1
+M-0137,2025,Wawa,Purok 3,24,20-24,2,4,16,22.6,Normal,Normal,0,Complete,0,Mid,7,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0138,2025,Bayugan Road,Purok 1,35,35+,1,2,5,27.9,Over,Normal,0,Complete,0,Near,9,0,34,Vaginal,Doctor,Normal,0,0,0
+M-0139,2024,Del Monte,Purok 4,20,20-24,1,2,5,18.7,Normal,Normal,1,Complete,0,Far,5,0,8,Vaginal,Midwife,Normal,0,0,0
+M-0140,2025,Libertad,Purok 2,26,25-29,1,3,9,22.0,Normal,Normal,0,Partial,0,Near,8,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0141,2022,Maligaya,Purok 5,24,20-24,2,4,11,21.3,Normal,Elevated,0,Partial,0,Mid,10,0,3,Vaginal,Midwife,Normal,0,0,0
+M-0142,2023,Sagmone,Purok 5,17,15-19,0,1,14,18.8,Normal,Normal,0,Complete,0,Near,4,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0143,2021,Sagmone,Purok 3,37,35+,2,3,13,23.7,Normal,Normal,0,None,0,Near,8,0,18,Vaginal,Midwife,Normal,0,0,0
+M-0144,2021,Tagbayagan,Purok 4,30,30-34,2,3,17,27.1,Over,High,0,Partial,0,Near,8,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0145,2021,Wawa,Purok 1,25,25-29,0,2,17,23.1,Normal,Normal,0,None,0,Mid,5,0,9,Vaginal,Doctor,Low,0,0,1
+M-0146,2021,Libertad,Purok 5,36,35+,3,4,8,23.9,Normal,Elevated,0,Complete,0,Near,8,0,1,Vaginal,Doctor,Normal,0,0,0
+M-0147,2023,Del Monte,Purok 4,29,25-29,3,4,13,29.4,Over,Normal,0,Complete,0,Mid,8,0,28,Cesarean,Nurse,Normal,0,0,0
+M-0148,2024,Del Monte,Purok 2,38,35+,5,7,8,23.2,Normal,Normal,0,None,0,Mid,8,1,-23,Vaginal,Midwife,Normal,0,0,0
+M-0149,2025,Del Monte,Purok 1,40,35+,0,1,11,26.3,Over,High,1,None,0,Near,8,1,-9,Vaginal,Nurse,Low,0,0,0
+M-0150,2025,Tagbayagan,Purok 3,30,30-34,1,2,13,27.1,Over,Elevated,0,None,0,Near,7,0,26,Vaginal,Midwife,Normal,0,0,0
+M-0151,2021,Bayugan Road,Purok 5,26,25-29,1,3,5,24.8,Normal,Normal,0,Partial,0,Mid,10,0,20,Cesarean,Midwife,Normal,0,0,0
+M-0152,2023,Maligaya,Purok 5,34,30-34,3,4,23,25.6,Over,Normal,0,Complete,0,Near,8,0,22,Vaginal,Doctor,Normal,0,0,0
+M-0153,2023,Bayugan Road,Purok 1,38,35+,6,7,15,23.3,Normal,Normal,0,Complete,0,Mid,9,1,-11,Vaginal,Midwife,Normal,0,0,0
+M-0154,2021,Poblacion,Purok 4,31,30-34,3,4,9,28.0,Over,Normal,1,Complete,0,Near,7,1,-26,Cesarean,Midwife,Normal,0,1,0
+M-0155,2021,Poblacion,Purok 1,21,20-24,0,2,21,20.0,Normal,Normal,0,None,0,Far,6,0,5,Vaginal,Doctor,Normal,0,0,1
+M-0156,2022,Poblacion,Purok 2,22,20-24,0,2,10,16.9,Under,Normal,0,Complete,0,Far,8,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0157,2025,Tagbayagan,Purok 3,37,35+,5,7,13,22.9,Normal,High,0,Partial,0,Near,6,0,12,Vaginal,Midwife,Normal,0,1,1
+M-0158,2022,Libertad,Purok 1,29,25-29,1,3,10,25.4,Over,Normal,0,None,0,Near,6,0,7,Vaginal,Doctor,Normal,0,0,0
+M-0159,2022,Libertad,Purok 1,17,15-19,0,1,19,21.9,Normal,Normal,0,None,0,Near,7,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0160,2025,Del Monte,Purok 5,36,35+,2,3,12,31.7,Over,Normal,0,None,0,Mid,10,0,1,Vaginal,Midwife,Normal,0,0,0
+M-0161,2022,Libertad,Purok 4,37,35+,6,7,13,21.5,Normal,Normal,1,Complete,1,Mid,5,0,31,Cesarean,Midwife,Normal,0,0,1
+M-0162,2024,Maligaya,Purok 4,39,35+,4,5,17,24.9,Normal,Elevated,0,Complete,0,Near,7,0,5,Vaginal,Nurse,Normal,0,0,1
+M-0163,2025,Wawa,Purok 3,15,15-19,0,2,15,21.2,Normal,Normal,1,None,0,Mid,6,0,30,Vaginal,Hilot,Normal,0,0,0
+M-0164,2021,Sagmone,Purok 3,22,20-24,0,1,12,22.1,Normal,Normal,0,Complete,0,Near,10,0,11,Vaginal,Doctor,Normal,0,0,0
+M-0165,2023,Wawa,Purok 1,31,30-34,1,3,17,28.0,Over,High,0,Complete,0,Mid,5,0,32,Vaginal,Midwife,Normal,0,0,1
+M-0166,2022,Maligaya,Purok 3,25,25-29,1,3,23,19.9,Normal,Normal,0,None,0,Near,6,0,18,Vaginal,Midwife,Normal,0,0,0
+M-0167,2021,Del Monte,Purok 4,26,25-29,3,4,13,23.9,Normal,Normal,0,Partial,0,Mid,7,0,17,Vaginal,Midwife,Normal,0,0,0
+M-0168,2021,Libertad,Purok 2,39,35+,6,8,13,22.6,Normal,Normal,1,Complete,0,Near,7,0,4,Vaginal,Doctor,Normal,0,0,0
+M-0169,2024,Del Monte,Purok 3,25,25-29,3,5,13,28.3,Over,Normal,1,Complete,1,Near,6,0,15,Vaginal,Doctor,Normal,0,1,1
+M-0170,2024,Del Monte,Purok 3,28,25-29,0,1,18,19.8,Normal,Normal,0,Complete,0,Mid,8,0,19,Cesarean,Doctor,Low,0,0,0
+M-0171,2023,Maligaya,Purok 5,19,15-19,1,2,9,20.3,Normal,Normal,0,None,0,Far,5,0,34,Vaginal,Midwife,Normal,0,1,0
+M-0172,2024,Del Monte,Purok 1,35,35+,1,2,11,26.1,Over,High,0,Partial,0,Far,6,0,9,Vaginal,Nurse,Normal,0,0,0
+M-0173,2024,Maligaya,Purok 1,15,15-19,1,3,5,17.4,Under,Normal,1,Complete,0,Far,5,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0174,2021,Bayugan Road,Purok 2,20,20-24,1,3,7,15.4,Under,Normal,0,Complete,0,Far,8,0,8,Vaginal,Midwife,Normal,0,1,0
+M-0175,2021,Libertad,Purok 1,15,15-19,0,1,10,20.3,Normal,Normal,1,None,0,Far,8,1,-5,Vaginal,Midwife,Normal,0,0,0
+M-0176,2022,Libertad,Purok 5,27,25-29,0,2,12,21.3,Normal,Normal,0,None,0,Mid,8,0,33,Vaginal,Doctor,Low,1,0,0
+M-0177,2023,Sagmone,Purok 2,20,20-24,2,3,20,20.0,Normal,High,0,Complete,0,Mid,8,0,5,Vaginal,Nurse,Normal,0,0,0
+M-0178,2025,Bayugan Road,Purok 2,36,35+,4,5,14,20.8,Normal,Normal,0,Partial,1,Far,7,0,34,Vaginal,Midwife,Normal,0,1,1
+M-0179,2025,Wawa,Purok 2,36,35+,3,4,8,22.8,Normal,Elevated,1,Complete,0,Far,4,0,3,Vaginal,Nurse,Normal,0,1,1
+M-0180,2025,Poblacion,Purok 5,35,35+,4,5,9,25.9,Over,Elevated,0,Complete,1,Mid,4,1,-26,Vaginal,Midwife,Normal,0,1,1
+M-0181,2022,Bayugan Road,Purok 4,24,20-24,0,1,18,20.9,Normal,Normal,0,Complete,0,Near,9,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0182,2023,Poblacion,Purok 3,23,20-24,0,1,17,23.3,Normal,Normal,0,Complete,0,Near,6,0,1,Vaginal,Midwife,Normal,0,0,0
+M-0183,2021,Bayugan Road,Purok 4,34,30-34,3,4,12,23.3,Normal,Normal,1,Complete,0,Near,8,0,21,Vaginal,Midwife,Normal,0,0,0
+M-0184,2023,Wawa,Purok 1,35,35+,2,4,10,29.1,Over,Normal,0,Complete,0,Near,7,0,25,Vaginal,Nurse,Normal,0,0,0
+M-0185,2021,Bayugan Road,Purok 4,38,35+,7,8,17,22.7,Normal,Normal,1,Complete,0,Far,3,1,-21,Vaginal,Midwife,Normal,1,0,1
+M-0186,2025,Wawa,Purok 2,35,35+,5,7,8,24.1,Normal,Normal,0,Complete,0,Near,8,1,-2,Vaginal,Midwife,Normal,0,0,0
+M-0187,2023,Del Monte,Purok 2,30,30-34,2,4,14,32.0,Over,Normal,0,Complete,0,Near,9,0,21,Vaginal,Midwife,Normal,0,0,0
+M-0188,2024,Libertad,Purok 1,20,20-24,0,2,22,21.4,Normal,Normal,0,Partial,0,Near,10,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0189,2021,Del Monte,Purok 1,26,25-29,1,2,13,22.7,Normal,Normal,0,Complete,0,Mid,9,0,15,Vaginal,Nurse,Normal,0,0,0
+M-0190,2025,Bayugan Road,Purok 4,19,15-19,0,2,9,19.2,Normal,Normal,0,Complete,0,Mid,9,0,31,Vaginal,Nurse,Normal,0,0,0
+M-0191,2023,Tagbayagan,Purok 5,27,25-29,2,3,14,24.7,Normal,Normal,0,None,0,Far,6,0,14,Vaginal,Midwife,Low,0,0,0
+M-0192,2021,Wawa,Purok 5,36,35+,4,5,10,23.1,Normal,Elevated,0,Complete,0,Near,4,0,13,Vaginal,Midwife,Normal,0,0,0
+M-0193,2022,Bayugan Road,Purok 2,44,35+,7,9,6,25.9,Over,Normal,0,None,0,Mid,6,1,-5,Vaginal,Midwife,Normal,1,1,1
+M-0194,2022,Tagbayagan,Purok 4,32,30-34,2,3,15,23.8,Normal,Normal,0,Partial,0,Near,4,1,-1,Vaginal,Nurse,Normal,0,1,0
+M-0195,2021,Bayugan Road,Purok 1,18,15-19,1,3,17,18.6,Normal,Normal,1,Partial,0,Far,3,1,-17,Vaginal,Midwife,Normal,0,0,0
+M-0196,2021,Libertad,Purok 4,37,35+,1,2,11,29.7,Over,High,0,Complete,0,Near,8,1,-20,Vaginal,Hilot,Normal,0,0,0
+M-0197,2024,Tagbayagan,Purok 3,40,35+,7,9,10,23.2,Normal,Normal,1,Complete,0,Far,5,0,2,Vaginal,Nurse,Normal,1,0,1
+M-0198,2025,Del Monte,Purok 5,23,20-24,0,2,8,24.0,Normal,Normal,0,Partial,0,Mid,7,0,10,Vaginal,Doctor,Normal,0,1,0
+M-0199,2024,Libertad,Purok 1,26,25-29,1,3,11,20.6,Normal,Normal,0,Partial,0,Mid,10,0,0,Vaginal,Doctor,Normal,0,0,0
+M-0200,2024,Bayugan Road,Purok 4,25,25-29,0,2,9,23.4,Normal,Normal,0,Complete,1,Mid,9,0,3,Cesarean,Midwife,Normal,1,0,0
+M-0201,2021,Poblacion,Purok 3,37,35+,7,9,7,23.3,Normal,Normal,0,Partial,0,Mid,8,1,-2,Vaginal,Midwife,Normal,0,0,0
+M-0202,2021,Poblacion,Purok 3,23,20-24,0,1,21,22.6,Normal,Normal,0,Complete,0,Mid,10,0,28,Vaginal,Midwife,Normal,0,1,0
+M-0203,2021,Del Monte,Purok 3,31,30-34,2,3,14,27.7,Over,Normal,0,None,0,Mid,10,0,3,Vaginal,Midwife,Normal,0,0,0
+M-0204,2025,Wawa,Purok 4,20,20-24,2,3,15,22.1,Normal,Normal,0,Partial,0,Near,9,0,16,Vaginal,Doctor,Normal,0,0,0
+M-0205,2024,Maligaya,Purok 3,25,25-29,1,3,16,20.1,Normal,Normal,0,Complete,0,Near,7,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0206,2025,Del Monte,Purok 3,32,30-34,2,4,15,28.9,Over,High,0,None,1,Near,7,0,2,Vaginal,Nurse,Normal,0,0,0
+M-0207,2025,Libertad,Purok 3,24,20-24,0,2,10,22.1,Normal,High,1,None,0,Mid,6,0,13,Vaginal,Nurse,Normal,0,0,0
+M-0208,2022,Maligaya,Purok 1,15,15-19,0,2,13,16.5,Under,Elevated,1,Partial,0,Far,6,0,3,Vaginal,Midwife,Normal,1,0,0
+M-0209,2023,Libertad,Purok 4,28,25-29,1,2,11,21.9,Normal,Normal,0,Complete,0,Near,6,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0210,2024,Bayugan Road,Purok 4,20,20-24,0,2,14,17.7,Under,Normal,1,Partial,0,Near,7,0,33,Cesarean,Midwife,Normal,0,0,0
+M-0211,2024,Tagbayagan,Purok 3,23,20-24,0,2,14,20.9,Normal,Normal,0,Partial,0,Near,8,0,14,Vaginal,Midwife,Low,0,0,0
+M-0212,2024,Sagmone,Purok 4,30,30-34,1,2,10,28.3,Over,Normal,1,Complete,0,Near,5,0,8,Vaginal,Doctor,Normal,0,0,0
+M-0213,2023,Sagmone,Purok 2,20,20-24,2,3,6,20.2,Normal,Elevated,0,None,0,Near,6,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0214,2021,Maligaya,Purok 2,33,30-34,2,4,13,28.2,Over,Normal,0,Complete,0,Near,7,0,33,Vaginal,Doctor,Normal,0,0,0
+M-0215,2025,Del Monte,Purok 5,17,15-19,0,1,11,19.4,Normal,Normal,1,Partial,1,Mid,6,0,5,Vaginal,Midwife,Low,0,0,1
+M-0216,2024,Tagbayagan,Purok 5,35,35+,2,4,5,29.0,Over,Normal,1,Partial,0,Near,5,0,23,Vaginal,Nurse,Normal,0,1,1
+M-0217,2025,Poblacion,Purok 5,16,15-19,1,3,14,19.6,Normal,Normal,1,Complete,1,Far,6,0,3,Vaginal,Doctor,Low,0,0,0
+M-0218,2022,Tagbayagan,Purok 1,21,20-24,0,2,16,14.5,Under,High,0,None,0,Far,5,0,10,Vaginal,Hilot,Normal,0,0,0
+M-0219,2021,Del Monte,Purok 3,34,30-34,2,4,23,19.4,Normal,Normal,1,Complete,1,Far,2,0,15,Vaginal,Nurse,Normal,0,0,1
+M-0220,2025,Libertad,Purok 4,19,15-19,1,3,10,16.8,Under,Normal,0,Complete,0,Mid,5,0,13,Vaginal,Doctor,Normal,0,1,1
+M-0221,2025,Libertad,Purok 1,25,25-29,3,5,10,19.5,Normal,Normal,0,Complete,0,Mid,8,0,6,Vaginal,Midwife,Normal,0,1,0
+M-0222,2025,Del Monte,Purok 5,28,25-29,0,2,7,21.6,Normal,Normal,0,Complete,0,Mid,8,0,27,Vaginal,Nurse,Normal,0,0,0
+M-0223,2023,Bayugan Road,Purok 4,34,30-34,3,4,13,24.4,Normal,Normal,0,Partial,0,Near,8,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0224,2025,Libertad,Purok 2,15,15-19,0,2,13,19.2,Normal,Normal,1,Complete,0,Near,9,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0225,2022,Maligaya,Purok 3,15,15-19,0,2,8,15.5,Under,Normal,1,None,0,Far,8,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0226,2024,Sagmone,Purok 5,34,30-34,2,4,11,24.7,Normal,Normal,0,None,0,Near,7,0,2,Vaginal,Midwife,Low,0,0,0
+M-0227,2023,Poblacion,Purok 5,15,15-19,2,3,5,17.5,Under,Normal,0,Partial,1,Far,4,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0228,2021,Libertad,Purok 5,26,25-29,2,3,16,22.6,Normal,Normal,0,Complete,0,Near,10,0,8,Cesarean,Midwife,Normal,0,0,0
+M-0229,2024,Libertad,Purok 5,17,15-19,0,2,9,16.6,Under,Normal,1,Partial,0,Far,7,0,10,Vaginal,Nurse,Normal,0,0,0
+M-0230,2022,Poblacion,Purok 4,44,35+,1,2,12,26.5,Over,Normal,0,Complete,0,Near,6,0,30,Cesarean,Doctor,Normal,0,0,0
+M-0231,2021,Tagbayagan,Purok 5,30,30-34,6,7,6,23.8,Normal,Normal,0,Partial,0,Near,8,0,22,Cesarean,Nurse,Normal,0,1,0
+M-0232,2024,Del Monte,Purok 5,37,35+,2,4,9,27.2,Over,Elevated,0,Complete,0,Near,10,0,24,Vaginal,Nurse,Normal,0,0,0
+M-0233,2024,Tagbayagan,Purok 1,15,15-19,0,1,11,16.1,Under,Elevated,0,None,0,Far,9,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0234,2022,Poblacion,Purok 4,17,15-19,1,3,12,18.8,Normal,Normal,0,Complete,0,Far,7,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0235,2025,Maligaya,Purok 2,31,30-34,1,2,14,28.4,Over,Normal,0,Complete,0,Near,10,0,0,Vaginal,Doctor,Normal,0,0,0
+M-0236,2024,Del Monte,Purok 3,15,15-19,0,1,18,16.9,Under,Normal,0,None,0,Far,2,1,-4,Cesarean,Midwife,Normal,0,0,1
+M-0237,2021,Maligaya,Purok 1,26,25-29,0,2,15,23.1,Normal,Normal,0,Complete,0,Mid,8,0,28,Vaginal,Hilot,Normal,0,0,0
+M-0238,2022,Bayugan Road,Purok 4,31,30-34,2,3,16,21.5,Normal,High,0,Partial,0,Far,4,0,16,Cesarean,Nurse,Normal,0,1,1
+M-0239,2025,Libertad,Purok 5,35,35+,2,4,19,19.2,Normal,Normal,0,None,0,Near,9,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0240,2021,Maligaya,Purok 3,37,35+,5,7,15,18.5,Normal,Normal,0,Complete,0,Near,10,0,27,Vaginal,Nurse,Normal,0,0,0
+M-0241,2025,Libertad,Purok 4,28,25-29,0,1,12,24.3,Normal,Normal,0,Complete,0,Mid,8,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0242,2023,Poblacion,Purok 2,30,30-34,7,9,17,30.7,Over,High,0,Complete,0,Far,5,0,2,Vaginal,Nurse,Normal,0,0,0
+M-0243,2024,Maligaya,Purok 4,34,30-34,1,2,17,27.4,Over,Elevated,0,Partial,0,Mid,6,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0244,2024,Sagmone,Purok 1,29,25-29,4,6,15,24.0,Normal,Normal,1,None,1,Near,10,0,34,Vaginal,Midwife,Normal,0,0,0
+M-0245,2023,Tagbayagan,Purok 5,38,35+,3,4,5,21.7,Normal,Normal,0,Complete,0,Near,9,0,6,Vaginal,Nurse,Normal,0,0,0
+M-0246,2023,Maligaya,Purok 2,25,25-29,0,1,8,21.2,Normal,Normal,0,Partial,0,Near,9,1,-1,Cesarean,Doctor,Normal,0,0,0
+M-0247,2023,Bayugan Road,Purok 3,22,20-24,1,2,11,22.0,Normal,Normal,0,Complete,1,Near,5,0,20,Vaginal,Midwife,Normal,0,0,1
+M-0248,2024,Wawa,Purok 5,36,35+,6,8,16,22.2,Normal,Normal,0,Partial,1,Near,8,0,11,Vaginal,Doctor,Normal,0,0,0
+M-0249,2024,Wawa,Purok 1,34,30-34,3,4,12,27.0,Over,Elevated,0,Partial,0,Mid,6,0,27,Vaginal,Doctor,Normal,1,0,0
+M-0250,2023,Sagmone,Purok 5,29,25-29,1,3,17,32.5,Over,Normal,0,None,0,Near,9,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0251,2023,Del Monte,Purok 4,20,20-24,0,1,18,18.4,Under,Normal,1,Complete,0,Near,6,0,4,Vaginal,Doctor,Normal,1,0,0
+M-0252,2024,Bayugan Road,Purok 5,21,20-24,0,1,17,22.0,Normal,Normal,0,Complete,0,Mid,7,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0253,2024,Sagmone,Purok 3,28,25-29,1,3,17,19.7,Normal,Normal,0,Complete,0,Far,5,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0254,2024,Sagmone,Purok 2,15,15-19,0,1,7,20.3,Normal,Elevated,1,Complete,0,Far,0,1,-10,Vaginal,Doctor,Normal,1,1,1
+M-0255,2023,Bayugan Road,Purok 3,16,15-19,0,1,14,17.6,Under,Normal,1,Complete,0,Near,5,1,-26,Vaginal,Midwife,Low,0,1,1
+M-0256,2023,Poblacion,Purok 3,25,25-29,1,3,9,17.0,Under,Normal,0,None,0,Far,3,0,4,Vaginal,Midwife,Normal,1,1,1
+M-0257,2023,Maligaya,Purok 5,35,35+,2,4,5,29.4,Over,Normal,0,Complete,0,Near,8,0,15,Vaginal,Nurse,Normal,0,0,0
+M-0258,2023,Wawa,Purok 3,19,15-19,0,1,11,16.4,Under,Normal,0,Complete,0,Far,7,0,31,Vaginal,Nurse,Normal,0,0,0
+M-0259,2021,Del Monte,Purok 3,15,15-19,0,2,18,17.8,Under,Normal,1,Partial,0,Far,7,0,27,Vaginal,Doctor,Normal,0,1,1
+M-0260,2023,Del Monte,Purok 1,17,15-19,1,3,14,14.9,Under,Normal,1,Complete,0,Far,7,0,15,Vaginal,Doctor,Low,0,0,0
+M-0261,2023,Del Monte,Purok 2,19,15-19,0,1,21,19.5,Normal,Normal,1,Complete,0,Mid,9,0,10,Vaginal,Nurse,Normal,0,0,0
+M-0262,2021,Tagbayagan,Purok 3,25,25-29,2,4,13,21.8,Normal,Elevated,0,None,0,Mid,9,0,28,Vaginal,Nurse,Normal,0,0,0
+M-0263,2025,Poblacion,Purok 2,36,35+,1,3,23,26.1,Over,Normal,0,Complete,0,Mid,9,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0264,2024,Poblacion,Purok 2,25,25-29,1,3,13,21.6,Normal,Normal,0,Complete,0,Mid,7,0,10,Cesarean,Midwife,Normal,0,0,1
+M-0265,2021,Bayugan Road,Purok 1,24,20-24,1,2,12,21.8,Normal,Normal,0,Complete,0,Mid,8,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0266,2022,Del Monte,Purok 5,26,25-29,0,1,6,26.3,Over,Normal,0,Complete,0,Near,9,0,10,Vaginal,Midwife,Normal,0,1,0
+M-0267,2023,Libertad,Purok 5,17,15-19,0,2,17,18.9,Normal,Normal,1,Complete,0,Mid,2,0,28,Vaginal,Midwife,Normal,1,0,1
+M-0268,2025,Del Monte,Purok 2,34,30-34,1,3,10,26.9,Over,Normal,0,Complete,0,Mid,10,0,33,Vaginal,Doctor,Normal,0,0,0
+M-0269,2023,Del Monte,Purok 1,21,20-24,1,2,9,21.1,Normal,Normal,0,Complete,0,Far,9,0,23,Vaginal,Doctor,Normal,0,0,0
+M-0270,2025,Wawa,Purok 5,18,15-19,0,1,18,17.5,Under,Normal,1,None,0,Near,6,0,17,Vaginal,Nurse,Normal,0,1,1
+M-0271,2021,Maligaya,Purok 5,22,20-24,0,2,17,22.2,Normal,Normal,0,Complete,0,Near,6,1,-1,Vaginal,Midwife,Normal,1,0,0
+M-0272,2023,Sagmone,Purok 5,31,30-34,4,6,17,25.4,Over,High,0,Complete,1,Far,6,0,2,Vaginal,Midwife,Normal,0,1,1
+M-0273,2025,Sagmone,Purok 3,35,35+,7,8,10,23.6,Normal,Normal,1,Complete,0,Near,7,0,1,Vaginal,Midwife,Normal,1,0,0
+M-0274,2025,Del Monte,Purok 4,36,35+,1,2,12,29.9,Over,Normal,0,None,0,Near,9,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0275,2022,Tagbayagan,Purok 4,27,25-29,0,2,12,21.3,Normal,Normal,0,Complete,0,Near,6,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0276,2024,Bayugan Road,Purok 2,21,20-24,0,2,16,21.6,Normal,Normal,0,None,0,Mid,10,0,7,Vaginal,Hilot,Normal,0,0,0
+M-0277,2021,Wawa,Purok 3,33,30-34,2,4,19,28.8,Over,Normal,0,Complete,1,Near,6,0,19,Cesarean,Midwife,Normal,0,0,0
+M-0278,2021,Bayugan Road,Purok 2,34,30-34,2,4,14,23.8,Normal,Normal,0,None,0,Far,7,0,30,Vaginal,Doctor,Normal,0,0,0
+M-0279,2025,Sagmone,Purok 4,23,20-24,1,3,21,20.1,Normal,Normal,0,Complete,0,Mid,5,0,22,Cesarean,Midwife,Normal,0,0,0
+M-0280,2024,Sagmone,Purok 5,37,35+,7,8,16,23.9,Normal,High,0,Complete,0,Mid,8,0,32,Vaginal,Doctor,Normal,0,0,0
+M-0281,2022,Tagbayagan,Purok 1,23,20-24,1,2,11,23.8,Normal,Normal,0,Complete,0,Mid,7,0,4,Cesarean,Nurse,Normal,0,0,0
+M-0282,2025,Del Monte,Purok 1,28,25-29,0,1,16,20.1,Normal,Elevated,0,Complete,0,Mid,10,0,2,Cesarean,Nurse,Normal,0,0,0
+M-0283,2025,Bayugan Road,Purok 2,16,15-19,1,2,20,16.8,Under,Normal,0,Partial,0,Near,5,1,-19,Vaginal,Midwife,Normal,0,0,1
+M-0284,2021,Poblacion,Purok 1,34,30-34,1,3,21,21.5,Normal,Normal,0,Partial,0,Mid,10,0,20,Vaginal,Nurse,Normal,0,0,0
+M-0285,2021,Bayugan Road,Purok 1,34,30-34,1,3,17,25.7,Over,Normal,0,Partial,0,Mid,6,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0286,2022,Tagbayagan,Purok 5,17,15-19,0,1,12,17.3,Under,Normal,1,Complete,0,Far,6,0,34,Vaginal,Nurse,Normal,0,0,0
+M-0287,2024,Poblacion,Purok 3,22,20-24,2,3,11,16.0,Under,Normal,0,Partial,0,Mid,8,0,3,Vaginal,Midwife,Normal,0,0,0
+M-0288,2023,Wawa,Purok 4,38,35+,2,3,15,24.2,Normal,Elevated,0,Complete,0,Near,9,0,32,Vaginal,Doctor,Normal,0,0,0
+M-0289,2023,Sagmone,Purok 3,24,20-24,0,1,20,15.3,Under,Elevated,0,None,0,Mid,9,0,2,Vaginal,Doctor,Normal,0,0,0
+M-0290,2023,Maligaya,Purok 4,26,25-29,0,1,14,15.6,Under,Normal,0,Partial,0,Far,8,0,18,Vaginal,Nurse,Normal,0,0,0
+M-0291,2023,Bayugan Road,Purok 4,22,20-24,0,1,14,19.4,Normal,Normal,0,Complete,0,Mid,6,0,29,Cesarean,Nurse,Low,1,1,1
+M-0292,2024,Sagmone,Purok 1,25,25-29,1,3,12,20.1,Normal,Normal,0,Partial,1,Mid,9,1,-27,Vaginal,Midwife,Normal,0,0,0
+M-0293,2021,Bayugan Road,Purok 1,21,20-24,2,3,11,24.4,Normal,Normal,0,Complete,0,Mid,7,0,7,Vaginal,Nurse,Normal,0,0,0
+M-0294,2023,Poblacion,Purok 3,34,30-34,7,9,11,22.7,Normal,Normal,0,Complete,0,Mid,9,0,21,Vaginal,Midwife,Normal,0,0,0
+M-0295,2022,Libertad,Purok 2,29,25-29,0,1,13,29.3,Over,High,1,Complete,0,Near,10,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0296,2024,Libertad,Purok 5,22,20-24,0,1,20,20.5,Normal,Normal,0,Partial,0,Near,5,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0297,2021,Poblacion,Purok 2,15,15-19,0,2,11,18.9,Normal,Normal,0,Complete,0,Near,7,0,32,Cesarean,Midwife,Normal,0,1,1
+M-0298,2021,Bayugan Road,Purok 2,18,15-19,0,2,12,15.7,Under,Normal,0,Complete,0,Far,8,0,22,Cesarean,Midwife,Normal,0,1,0
+M-0299,2023,Maligaya,Purok 3,21,20-24,2,3,8,22.1,Normal,Normal,0,Partial,0,Mid,10,0,3,Vaginal,Doctor,Normal,0,0,0
+M-0300,2023,Libertad,Purok 1,21,20-24,0,1,15,17.6,Under,Normal,1,Complete,0,Far,5,0,11,Vaginal,Midwife,Normal,0,0,1
+M-0301,2023,Libertad,Purok 5,22,20-24,1,2,18,26.2,Over,Normal,0,Partial,0,Mid,8,0,30,Vaginal,Doctor,Normal,0,0,0
+M-0302,2025,Libertad,Purok 1,40,35+,1,2,19,29.6,Over,Normal,1,Complete,0,Near,9,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0303,2024,Wawa,Purok 5,17,15-19,0,2,13,16.4,Under,Normal,1,Complete,0,Far,5,0,33,Vaginal,Doctor,Normal,0,1,0
+M-0304,2022,Tagbayagan,Purok 4,19,15-19,0,1,15,18.7,Normal,Normal,0,Partial,0,Far,6,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0305,2024,Bayugan Road,Purok 5,27,25-29,4,5,11,32.3,Over,High,0,Complete,0,Far,2,1,-13,Vaginal,Midwife,Normal,1,0,1
+M-0306,2023,Poblacion,Purok 2,30,30-34,0,1,14,19.1,Normal,Normal,0,Partial,0,Near,10,0,29,Vaginal,Doctor,Normal,0,0,0
+M-0307,2022,Sagmone,Purok 5,22,20-24,0,1,13,16.0,Under,Normal,0,Partial,0,Near,7,0,27,Vaginal,Nurse,Normal,0,0,1
+M-0308,2021,Wawa,Purok 5,32,30-34,2,3,12,28.1,Over,Normal,0,Partial,0,Near,7,0,8,Vaginal,Hilot,Normal,0,0,0
+M-0309,2021,Wawa,Purok 3,27,25-29,4,5,13,27.7,Over,High,0,Complete,0,Mid,8,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0310,2022,Maligaya,Purok 2,26,25-29,1,3,14,21.4,Normal,Normal,0,Partial,0,Near,10,0,8,Vaginal,Nurse,Normal,0,0,0
+M-0311,2025,Maligaya,Purok 1,21,20-24,1,2,11,19.7,Normal,Normal,0,Complete,0,Mid,10,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0312,2023,Poblacion,Purok 1,41,35+,4,5,11,26.5,Over,Normal,0,Complete,0,Mid,7,0,0,Vaginal,Nurse,Normal,0,0,0
+M-0313,2023,Maligaya,Purok 3,21,20-24,1,3,20,14.9,Under,Normal,1,Complete,1,Far,1,0,23,Cesarean,Midwife,Normal,0,0,0
+M-0314,2022,Sagmone,Purok 5,25,25-29,1,3,24,21.6,Normal,Normal,0,Complete,0,Near,9,0,5,Vaginal,Midwife,Normal,0,1,0
+M-0315,2022,Sagmone,Purok 3,28,25-29,2,3,7,25.9,Over,Normal,0,Complete,0,Far,5,1,-1,Cesarean,Midwife,Low,0,0,0
+M-0316,2024,Bayugan Road,Purok 5,22,20-24,3,4,6,21.9,Normal,Normal,0,Complete,0,Far,7,1,-6,Vaginal,Nurse,Normal,0,0,0
+M-0317,2021,Bayugan Road,Purok 4,33,30-34,3,5,8,26.7,Over,Normal,0,Complete,0,Far,8,0,23,Vaginal,Midwife,Normal,0,1,0
+M-0318,2024,Tagbayagan,Purok 4,22,20-24,0,1,12,15.1,Under,Normal,1,Partial,0,Far,6,0,15,Vaginal,Midwife,Low,0,1,1
+M-0319,2025,Del Monte,Purok 4,29,25-29,2,4,16,21.6,Normal,Normal,0,Complete,0,Mid,10,0,28,Vaginal,Doctor,Normal,0,0,0
+M-0320,2025,Tagbayagan,Purok 5,31,30-34,4,5,15,22.6,Normal,Normal,0,Complete,0,Near,10,0,6,Vaginal,Hilot,Normal,0,0,0
+M-0321,2022,Wawa,Purok 5,32,30-34,2,3,13,28.9,Over,High,0,Complete,0,Mid,10,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0322,2025,Bayugan Road,Purok 1,39,35+,3,5,14,21.5,Normal,Normal,0,Complete,1,Near,10,0,33,Vaginal,Doctor,Normal,0,1,0
+M-0323,2022,Maligaya,Purok 3,20,20-24,4,5,9,23.5,Normal,Normal,0,Partial,0,Mid,10,0,12,Vaginal,Midwife,Normal,0,0,0
+M-0324,2022,Wawa,Purok 3,25,25-29,1,3,11,22.2,Normal,Normal,0,None,0,Mid,8,0,0,Vaginal,Nurse,Normal,0,0,0
+M-0325,2022,Libertad,Purok 5,37,35+,3,5,12,24.3,Normal,Normal,0,Complete,0,Mid,6,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0326,2021,Bayugan Road,Purok 2,24,20-24,1,2,5,24.6,Normal,Normal,0,Partial,0,Mid,10,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0327,2022,Sagmone,Purok 5,19,15-19,0,1,7,21.2,Normal,Normal,0,Complete,0,Near,8,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0328,2025,Sagmone,Purok 3,24,20-24,0,1,7,20.7,Normal,Normal,0,None,0,Near,10,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0329,2024,Wawa,Purok 5,24,20-24,2,4,15,21.0,Normal,Normal,0,Complete,0,Near,7,0,11,Vaginal,Doctor,Low,0,0,0
+M-0330,2022,Bayugan Road,Purok 4,31,30-34,4,5,13,28.2,Over,Normal,1,Complete,0,Mid,10,0,27,Cesarean,Doctor,Normal,0,0,0
+M-0331,2022,Wawa,Purok 2,34,30-34,2,4,15,23.8,Normal,Normal,0,Complete,0,Near,4,1,-26,Vaginal,Midwife,Normal,0,1,0
+M-0332,2022,Wawa,Purok 5,24,20-24,4,6,5,20.5,Normal,Normal,0,Complete,1,Near,7,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0333,2021,Maligaya,Purok 1,18,15-19,1,3,5,14.5,Under,Normal,1,Partial,0,Far,4,0,21,Vaginal,Midwife,Normal,0,0,1
+M-0334,2021,Maligaya,Purok 1,26,25-29,0,1,15,21.0,Normal,Elevated,0,Complete,0,Near,9,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0335,2025,Sagmone,Purok 3,24,20-24,1,2,5,22.6,Normal,Normal,0,Complete,0,Near,10,0,28,Vaginal,Nurse,Normal,0,0,0
+M-0336,2024,Poblacion,Purok 2,35,35+,1,3,18,24.2,Normal,Normal,0,Complete,0,Near,6,1,-1,Vaginal,Doctor,Normal,0,0,0
+M-0337,2024,Bayugan Road,Purok 1,19,15-19,0,2,5,19.7,Normal,Normal,0,None,0,Far,5,1,-17,Vaginal,Midwife,Normal,0,0,1
+M-0338,2022,Del Monte,Purok 5,25,25-29,1,2,16,32.0,Over,High,0,Partial,0,Far,6,0,23,Vaginal,Midwife,Normal,1,1,1
+M-0339,2025,Wawa,Purok 1,38,35+,1,3,8,25.4,Over,Normal,0,None,0,Mid,10,1,-12,Vaginal,Nurse,Normal,0,0,0
+M-0340,2021,Wawa,Purok 3,25,25-29,1,2,17,24.5,Normal,Normal,0,Partial,0,Near,9,0,9,Vaginal,Nurse,Normal,0,1,0
+M-0341,2025,Maligaya,Purok 2,19,15-19,0,2,26,18.9,Normal,Normal,0,None,0,Far,4,0,11,Vaginal,Nurse,Normal,0,0,1
+M-0342,2023,Wawa,Purok 2,34,30-34,4,6,5,31.6,Over,Normal,0,Complete,0,Mid,6,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0343,2022,Poblacion,Purok 2,15,15-19,0,1,15,20.8,Normal,Normal,1,Complete,0,Near,10,1,-29,Vaginal,Doctor,Normal,0,0,0
+M-0344,2024,Libertad,Purok 2,15,15-19,0,1,5,19.2,Normal,Normal,1,Complete,0,Near,9,1,-21,Cesarean,Midwife,Normal,1,0,0
+M-0345,2023,Tagbayagan,Purok 4,32,30-34,4,5,14,29.8,Over,High,0,Complete,0,Far,4,0,2,Vaginal,Doctor,Normal,0,1,1
+M-0346,2022,Wawa,Purok 2,31,30-34,3,4,11,28.1,Over,High,0,Partial,0,Far,4,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0347,2024,Maligaya,Purok 4,19,15-19,0,1,13,17.4,Under,Normal,1,Complete,0,Near,7,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0348,2024,Wawa,Purok 3,24,20-24,3,5,8,21.4,Normal,Elevated,0,Complete,0,Near,9,1,-29,Vaginal,Midwife,Low,0,0,0
+M-0349,2024,Poblacion,Purok 4,27,25-29,1,2,16,23.1,Normal,Normal,0,Partial,1,Far,5,1,-25,Vaginal,Doctor,Normal,0,0,1
+M-0350,2023,Sagmone,Purok 3,34,30-34,3,4,5,27.2,Over,High,1,Complete,0,Mid,3,1,-19,Vaginal,Midwife,Normal,0,1,1
+M-0351,2022,Del Monte,Purok 2,38,35+,7,8,18,23.7,Normal,Normal,1,Complete,0,Far,8,0,12,Vaginal,Nurse,Normal,0,0,0
+M-0352,2023,Bayugan Road,Purok 3,24,20-24,3,4,10,17.8,Under,Normal,0,Complete,0,Near,5,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0353,2025,Poblacion,Purok 4,18,15-19,0,2,6,25.1,Over,Normal,0,Partial,0,Near,10,0,4,Vaginal,Doctor,Normal,0,0,0
+M-0354,2022,Tagbayagan,Purok 3,27,25-29,1,2,19,21.6,Normal,Normal,0,Complete,1,Mid,8,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0355,2025,Bayugan Road,Purok 5,29,25-29,0,2,12,22.8,Normal,Normal,0,Complete,0,Mid,7,0,4,Vaginal,Doctor,Normal,1,1,0
+M-0356,2021,Libertad,Purok 3,27,25-29,2,3,21,24.6,Normal,Normal,1,Complete,0,Near,10,0,1,Vaginal,Doctor,Normal,0,0,0
+M-0357,2021,Del Monte,Purok 2,16,15-19,1,3,17,18.0,Under,Normal,1,Partial,0,Mid,9,0,12,Vaginal,Midwife,Normal,0,0,0
+M-0358,2022,Bayugan Road,Purok 1,33,30-34,4,6,8,31.1,Over,Normal,0,Complete,0,Mid,10,0,20,Vaginal,Midwife,Low,1,0,0
+M-0359,2021,Wawa,Purok 2,34,30-34,0,1,12,26.3,Over,Normal,0,Complete,0,Near,8,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0360,2025,Poblacion,Purok 1,30,30-34,2,3,13,26.3,Over,Normal,0,None,0,Near,8,0,1,Vaginal,Midwife,Normal,1,0,0
+M-0361,2022,Libertad,Purok 1,16,15-19,0,2,19,19.5,Normal,Normal,0,None,0,Far,4,0,14,Vaginal,Doctor,Low,0,0,1
+M-0362,2021,Libertad,Purok 2,18,15-19,1,3,14,17.9,Under,Normal,1,Complete,0,Near,6,0,24,Vaginal,Midwife,Normal,0,1,1
+M-0363,2024,Del Monte,Purok 2,27,25-29,0,1,13,24.6,Normal,Normal,0,Complete,0,Far,9,0,7,Cesarean,Midwife,Normal,0,0,0
+M-0364,2025,Bayugan Road,Purok 5,19,15-19,1,3,11,15.4,Under,Normal,1,Complete,1,Far,3,0,25,Vaginal,Midwife,Normal,0,0,1
+M-0365,2025,Poblacion,Purok 4,27,25-29,5,7,12,28.0,Over,Normal,0,Partial,0,Near,9,0,19,Vaginal,Midwife,Normal,0,0,0
+M-0366,2021,Wawa,Purok 4,37,35+,5,7,18,26.6,Over,Normal,0,Complete,0,Near,7,1,-13,Vaginal,Midwife,Normal,0,0,0
+M-0367,2024,Wawa,Purok 3,27,25-29,1,2,12,18.6,Normal,Normal,0,None,0,Near,5,0,4,Vaginal,Doctor,Normal,0,0,0
+M-0368,2022,Maligaya,Purok 1,31,30-34,1,3,10,29.5,Over,Normal,1,Partial,1,Mid,6,1,-9,Vaginal,Midwife,Low,1,0,1
+M-0369,2025,Poblacion,Purok 5,37,35+,3,5,9,25.0,Over,Normal,0,Complete,1,Mid,9,0,30,Vaginal,Nurse,Normal,0,1,0
+M-0370,2024,Poblacion,Purok 3,35,35+,4,6,10,27.5,Over,Normal,0,Complete,0,Far,6,1,-25,Vaginal,Doctor,Normal,1,0,0
+M-0371,2024,Poblacion,Purok 3,30,30-34,1,2,6,19.2,Normal,Normal,0,None,0,Near,6,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0372,2025,Tagbayagan,Purok 4,22,20-24,1,3,9,24.9,Normal,Normal,0,Partial,0,Near,8,0,20,Vaginal,Nurse,Low,0,0,0
+M-0373,2025,Wawa,Purok 1,34,30-34,4,5,19,23.0,Normal,Normal,1,Partial,0,Near,8,0,18,Vaginal,Doctor,Normal,0,0,0
+M-0374,2021,Maligaya,Purok 3,25,25-29,2,3,11,21.2,Normal,Normal,0,Complete,0,Near,7,0,18,Vaginal,Doctor,Normal,0,0,0
+M-0375,2024,Libertad,Purok 4,34,30-34,4,5,15,26.3,Over,Normal,0,Partial,0,Far,4,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0376,2021,Maligaya,Purok 4,20,20-24,0,1,5,20.0,Normal,Elevated,0,Partial,0,Near,8,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0377,2025,Bayugan Road,Purok 3,15,15-19,1,3,15,18.2,Under,Normal,1,None,0,Far,5,0,4,Vaginal,Midwife,Normal,0,1,1
+M-0378,2024,Sagmone,Purok 5,29,25-29,6,8,11,22.0,Normal,High,0,Complete,0,Far,7,0,2,Vaginal,Doctor,Normal,0,0,0
+M-0379,2021,Libertad,Purok 5,36,35+,7,8,10,25.3,Over,Normal,0,Complete,0,Far,3,1,-27,Cesarean,Midwife,Normal,0,0,1
+M-0380,2022,Tagbayagan,Purok 1,15,15-19,0,1,13,16.3,Under,Normal,1,Complete,0,Far,5,0,25,Vaginal,Midwife,Low,0,0,1
+M-0381,2025,Poblacion,Purok 1,17,15-19,0,1,10,15.3,Under,Normal,0,Partial,0,Far,8,1,-23,Vaginal,Doctor,Normal,1,0,0
+M-0382,2024,Maligaya,Purok 3,27,25-29,1,3,5,21.0,Normal,Normal,0,None,0,Mid,6,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0383,2022,Bayugan Road,Purok 5,34,30-34,3,4,16,24.6,Normal,Elevated,0,Complete,0,Mid,8,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0384,2025,Bayugan Road,Purok 3,32,30-34,6,7,13,28.0,Over,High,0,Complete,0,Mid,10,0,20,Vaginal,Nurse,Normal,0,0,0
+M-0385,2024,Wawa,Purok 2,35,35+,6,8,11,24.1,Normal,Elevated,0,Complete,0,Near,6,0,20,Vaginal,Midwife,Low,0,0,0
+M-0386,2021,Tagbayagan,Purok 3,21,20-24,0,2,8,18.8,Normal,Normal,1,Partial,0,Far,6,0,5,Cesarean,Midwife,Normal,0,0,1
+M-0387,2022,Bayugan Road,Purok 5,27,25-29,5,6,5,23.9,Normal,Normal,1,Partial,0,Mid,10,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0388,2025,Wawa,Purok 1,29,25-29,1,2,13,27.9,Over,Normal,1,Complete,0,Near,8,0,7,Vaginal,Nurse,Normal,0,1,0
+M-0389,2022,Del Monte,Purok 3,35,35+,2,3,19,22.1,Normal,Normal,1,Complete,0,Mid,5,0,15,Vaginal,Doctor,Normal,0,0,1
+M-0390,2021,Sagmone,Purok 4,22,20-24,0,2,13,17.6,Under,Normal,0,None,1,Far,6,0,8,Vaginal,Doctor,Normal,0,0,1
+M-0391,2024,Del Monte,Purok 2,20,20-24,0,2,6,18.3,Under,Normal,1,Complete,0,Far,6,0,15,Vaginal,Nurse,Low,0,0,0
+M-0392,2025,Maligaya,Purok 1,21,20-24,0,1,13,19.4,Normal,Normal,0,Complete,0,Far,3,0,0,Vaginal,Doctor,Normal,0,0,0
+M-0393,2023,Wawa,Purok 4,27,25-29,0,1,12,20.4,Normal,Normal,0,Complete,0,Near,8,0,32,Vaginal,Nurse,Normal,0,0,0
+M-0394,2025,Poblacion,Purok 4,33,30-34,6,7,16,22.7,Normal,Normal,0,Complete,0,Mid,9,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0395,2021,Maligaya,Purok 4,23,20-24,0,1,15,17.1,Under,Normal,1,Complete,0,Near,9,0,11,Vaginal,Nurse,Normal,0,0,0
+M-0396,2024,Maligaya,Purok 4,28,25-29,2,4,5,20.6,Normal,Normal,0,Partial,0,Near,7,0,28,Vaginal,Doctor,Normal,0,1,0
+M-0397,2024,Bayugan Road,Purok 4,32,30-34,3,4,14,29.8,Over,Normal,0,Complete,0,Near,8,0,18,Cesarean,Midwife,Normal,0,1,0
+M-0398,2025,Maligaya,Purok 2,26,25-29,3,5,7,19.1,Normal,Normal,1,Partial,0,Near,10,0,1,Vaginal,Midwife,Normal,0,0,0
+M-0399,2023,Poblacion,Purok 1,24,20-24,0,1,6,19.2,Normal,Normal,0,Partial,0,Near,8,0,9,Vaginal,Midwife,Normal,1,0,0
+M-0400,2025,Libertad,Purok 5,21,20-24,0,2,11,16.9,Under,Normal,1,Complete,0,Mid,6,0,1,Vaginal,Doctor,Normal,0,1,0
+M-0401,2021,Wawa,Purok 2,35,35+,4,5,14,23.7,Normal,Normal,0,Complete,0,Mid,10,0,24,Vaginal,Hilot,Normal,0,0,0
+M-0402,2021,Poblacion,Purok 5,37,35+,5,7,5,21.4,Normal,Normal,0,Complete,0,Far,6,0,27,Vaginal,Doctor,Normal,0,0,0
+M-0403,2024,Bayugan Road,Purok 3,28,25-29,1,2,15,20.9,Normal,Normal,0,Complete,0,Near,10,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0404,2021,Sagmone,Purok 3,29,25-29,0,1,15,27.8,Over,High,0,Partial,0,Near,6,0,0,Vaginal,Doctor,Normal,0,0,0
+M-0405,2025,Wawa,Purok 1,29,25-29,3,4,12,27.8,Over,Normal,0,Complete,0,Far,6,0,8,Vaginal,Nurse,Normal,0,0,0
+M-0406,2021,Libertad,Purok 5,27,25-29,2,4,8,28.8,Over,High,0,Partial,0,Near,9,0,16,Vaginal,Doctor,Normal,0,0,0
+M-0407,2024,Tagbayagan,Purok 3,28,25-29,1,2,8,27.3,Over,Normal,0,Complete,0,Near,8,0,5,Vaginal,Midwife,Normal,0,0,0
+M-0408,2023,Sagmone,Purok 5,25,25-29,1,2,17,31.2,Over,High,0,Complete,0,Near,6,0,3,Cesarean,Midwife,Normal,0,0,0
+M-0409,2024,Del Monte,Purok 4,21,20-24,0,2,5,18.4,Under,Normal,0,Complete,0,Far,3,0,10,Vaginal,Midwife,Low,0,0,0
+M-0410,2024,Maligaya,Purok 1,24,20-24,0,2,17,16.0,Under,Normal,1,Complete,0,Far,9,1,-21,Vaginal,Midwife,Normal,0,0,0
+M-0411,2023,Tagbayagan,Purok 5,41,35+,2,4,11,24.2,Normal,Normal,0,Partial,0,Near,8,0,3,Cesarean,Midwife,Normal,0,0,0
+M-0412,2023,Tagbayagan,Purok 3,20,20-24,3,4,12,22.2,Normal,Normal,0,Partial,0,Mid,10,0,34,Vaginal,Midwife,Normal,0,0,0
+M-0413,2023,Poblacion,Purok 1,21,20-24,0,1,5,19.7,Normal,Normal,1,Complete,0,Mid,9,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0414,2024,Libertad,Purok 3,36,35+,1,2,11,27.4,Over,Normal,1,Partial,0,Near,9,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0415,2024,Poblacion,Purok 4,24,20-24,1,2,15,23.4,Normal,Normal,0,Partial,1,Near,5,0,0,Vaginal,Nurse,Normal,0,0,1
+M-0416,2023,Libertad,Purok 4,25,25-29,1,3,6,22.1,Normal,Normal,1,Complete,0,Mid,9,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0417,2022,Tagbayagan,Purok 2,15,15-19,0,2,14,20.2,Normal,Normal,0,Complete,0,Far,9,0,20,Vaginal,Nurse,Normal,0,0,0
+M-0418,2021,Maligaya,Purok 5,37,35+,5,7,12,26.3,Over,Elevated,0,Complete,0,Mid,8,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0419,2024,Del Monte,Purok 2,15,15-19,0,2,9,17.9,Under,Normal,0,Complete,1,Far,10,0,27,Vaginal,Hilot,Normal,0,0,0
+M-0420,2022,Poblacion,Purok 3,32,30-34,2,3,16,28.0,Over,Normal,0,None,0,Near,3,1,-15,Vaginal,Doctor,Normal,0,0,1
+M-0421,2023,Sagmone,Purok 5,20,20-24,1,3,5,22.9,Normal,Normal,1,Complete,0,Near,5,0,31,Vaginal,Nurse,Normal,0,0,0
+M-0422,2025,Wawa,Purok 1,27,25-29,0,2,14,21.7,Normal,Normal,1,Complete,0,Near,10,0,26,Cesarean,Doctor,Normal,0,0,0
+M-0423,2024,Poblacion,Purok 3,39,35+,4,6,19,27.0,Over,Normal,0,Partial,0,Mid,7,0,29,Vaginal,Doctor,Normal,0,1,0
+M-0424,2022,Del Monte,Purok 3,33,30-34,4,6,18,24.1,Normal,Normal,0,Complete,0,Mid,10,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0425,2023,Wawa,Purok 4,32,30-34,1,2,14,23.3,Normal,Normal,0,Partial,0,Mid,10,0,8,Vaginal,Midwife,Normal,0,0,0
+M-0426,2022,Bayugan Road,Purok 4,18,15-19,0,1,11,21.2,Normal,Normal,0,Complete,0,Near,10,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0427,2024,Maligaya,Purok 4,24,20-24,2,3,9,19.8,Normal,Normal,0,Complete,0,Near,9,0,34,Vaginal,Midwife,Normal,0,0,0
+M-0428,2021,Del Monte,Purok 2,17,15-19,0,2,11,18.5,Normal,Elevated,0,Complete,1,Mid,7,1,-5,Vaginal,Midwife,Normal,0,1,0
+M-0429,2025,Sagmone,Purok 3,26,25-29,1,2,14,27.0,Over,High,0,Complete,0,Near,5,0,3,Vaginal,Nurse,Normal,0,0,0
+M-0430,2025,Libertad,Purok 1,20,20-24,0,1,8,19.5,Normal,Normal,0,Complete,1,Mid,8,0,3,Vaginal,Midwife,Normal,0,0,1
+M-0431,2022,Bayugan Road,Purok 5,30,30-34,3,4,15,26.2,Over,High,1,Partial,0,Mid,6,0,7,Vaginal,Doctor,Normal,0,0,0
+M-0432,2022,Wawa,Purok 2,15,15-19,1,2,22,17.7,Under,Normal,1,Partial,0,Far,7,0,25,Vaginal,Midwife,Normal,0,1,1
+M-0433,2023,Sagmone,Purok 3,34,30-34,7,9,12,26.1,Over,Normal,0,Partial,0,Mid,9,0,13,Vaginal,Midwife,Normal,0,0,0
+M-0434,2024,Bayugan Road,Purok 4,34,30-34,5,7,6,24.6,Normal,High,0,Complete,0,Near,8,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0435,2024,Wawa,Purok 4,20,20-24,2,4,6,21.1,Normal,Normal,0,None,0,Mid,9,0,4,Vaginal,Midwife,Normal,0,0,0
+M-0436,2021,Wawa,Purok 1,36,35+,4,5,15,23.2,Normal,Normal,0,Complete,0,Near,9,0,2,Vaginal,Nurse,Normal,0,0,0
+M-0437,2024,Del Monte,Purok 4,27,25-29,2,3,12,22.3,Normal,Normal,0,Partial,1,Mid,5,0,26,Vaginal,Nurse,Normal,0,1,1
+M-0438,2021,Poblacion,Purok 2,32,30-34,3,4,16,25.0,Over,Normal,0,Partial,0,Mid,10,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0439,2022,Sagmone,Purok 3,25,25-29,1,3,10,23.3,Normal,Normal,0,Complete,0,Mid,10,0,1,Vaginal,Midwife,Low,0,0,0
+M-0440,2024,Sagmone,Purok 1,31,30-34,2,4,16,29.0,Over,Normal,0,Complete,0,Far,7,0,7,Vaginal,Nurse,Normal,0,0,0
+M-0441,2025,Maligaya,Purok 4,29,25-29,0,1,11,30.3,Over,Normal,1,Partial,0,Near,7,0,11,Vaginal,Midwife,Low,0,0,0
+M-0442,2024,Libertad,Purok 3,37,35+,5,6,9,24.9,Normal,Normal,0,Partial,0,Near,10,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0443,2021,Tagbayagan,Purok 1,23,20-24,0,1,10,25.2,Over,Normal,0,Complete,0,Mid,5,0,31,Cesarean,Midwife,Normal,1,1,0
+M-0444,2024,Poblacion,Purok 1,38,35+,4,6,7,24.9,Normal,High,0,Partial,0,Far,5,0,6,Vaginal,Doctor,Normal,1,1,1
+M-0445,2021,Libertad,Purok 4,38,35+,1,2,21,27.5,Over,Normal,1,Complete,0,Mid,9,0,21,Vaginal,Midwife,Normal,0,0,0
+M-0446,2022,Maligaya,Purok 1,15,15-19,1,3,12,19.1,Normal,Elevated,1,Complete,0,Near,7,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0447,2021,Libertad,Purok 3,35,35+,5,6,15,25.2,Over,Normal,0,Partial,0,Far,8,0,17,Vaginal,Hilot,Normal,0,0,0
+M-0448,2025,Del Monte,Purok 4,21,20-24,4,5,10,33.2,Over,Normal,0,Partial,0,Mid,8,0,10,Cesarean,Nurse,Low,0,0,0
+M-0449,2022,Poblacion,Purok 5,23,20-24,2,4,7,21.0,Normal,Normal,0,Complete,0,Near,7,0,12,Vaginal,Doctor,Normal,0,0,0
+M-0450,2023,Wawa,Purok 1,28,25-29,2,4,11,24.7,Normal,Normal,1,Complete,0,Near,10,0,20,Cesarean,Doctor,Normal,0,0,0
+M-0451,2024,Maligaya,Purok 2,24,20-24,3,5,17,22.0,Normal,Normal,0,Complete,0,Mid,6,0,20,Vaginal,Nurse,Normal,0,0,0
+M-0452,2025,Sagmone,Purok 1,20,20-24,1,2,10,23.9,Normal,Normal,1,Complete,0,Mid,9,0,4,Vaginal,Doctor,Normal,0,0,0
+M-0453,2025,Maligaya,Purok 5,22,20-24,0,1,8,20.8,Normal,Normal,0,Complete,0,Mid,5,0,5,Vaginal,Doctor,Normal,0,1,0
+M-0454,2021,Wawa,Purok 3,39,35+,1,3,13,25.1,Over,Normal,0,Complete,0,Near,8,1,-16,Vaginal,Midwife,Normal,0,0,0
+M-0455,2022,Libertad,Purok 5,15,15-19,0,2,14,17.0,Under,Normal,0,Partial,0,Far,7,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0456,2023,Tagbayagan,Purok 1,22,20-24,0,1,19,20.3,Normal,Normal,0,Complete,0,Far,3,1,-9,Vaginal,Nurse,Normal,0,1,1
+M-0457,2024,Del Monte,Purok 4,31,30-34,4,6,14,29.3,Over,Normal,0,Complete,1,Mid,9,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0458,2022,Del Monte,Purok 1,21,20-24,0,2,15,23.7,Normal,Normal,0,Complete,1,Near,8,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0459,2022,Libertad,Purok 1,29,25-29,1,3,15,24.6,Normal,High,0,Complete,0,Far,8,1,-29,Cesarean,Doctor,Normal,0,1,0
+M-0460,2024,Tagbayagan,Purok 3,15,15-19,0,1,7,17.3,Under,Normal,0,Complete,0,Far,5,0,1,Vaginal,Nurse,Normal,0,0,1
+M-0461,2023,Tagbayagan,Purok 2,28,25-29,0,2,8,22.7,Normal,Normal,0,Complete,1,Mid,9,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0462,2024,Poblacion,Purok 2,21,20-24,0,2,7,17.9,Under,Normal,1,Complete,0,Far,7,0,34,Vaginal,Doctor,Normal,0,0,0
+M-0463,2022,Libertad,Purok 1,30,30-34,6,7,6,25.7,Over,Normal,0,Complete,0,Near,7,0,32,Vaginal,Midwife,Normal,0,1,0
+M-0464,2023,Poblacion,Purok 3,17,15-19,0,1,16,16.8,Under,Normal,0,Complete,0,Far,4,0,10,Vaginal,Doctor,Normal,0,0,1
+M-0465,2021,Bayugan Road,Purok 2,16,15-19,0,2,13,17.6,Under,Normal,0,None,0,Far,5,0,18,Vaginal,Hilot,Normal,0,0,1
+M-0466,2021,Tagbayagan,Purok 5,35,35+,2,3,12,30.6,Over,Normal,1,Complete,0,Mid,8,0,10,Vaginal,Nurse,Low,0,0,0
+M-0467,2021,Bayugan Road,Purok 4,32,30-34,5,6,5,19.9,Normal,Normal,0,Complete,0,Mid,10,0,32,Vaginal,Nurse,Normal,0,0,0
+M-0468,2021,Tagbayagan,Purok 3,30,30-34,2,3,21,23.1,Normal,Normal,0,Complete,0,Near,8,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0469,2022,Del Monte,Purok 4,25,25-29,2,4,8,21.4,Normal,Normal,0,Complete,0,Near,9,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0470,2021,Maligaya,Purok 3,32,30-34,4,6,21,22.4,Normal,Normal,0,Complete,0,Near,6,1,-15,Vaginal,Doctor,Normal,0,0,0
+M-0471,2021,Bayugan Road,Purok 3,23,20-24,2,4,5,22.6,Normal,Normal,0,Partial,0,Near,10,0,11,Vaginal,Midwife,Low,0,0,0
+M-0472,2025,Sagmone,Purok 5,16,15-19,1,3,8,19.7,Normal,Normal,0,Complete,1,Far,6,0,15,Cesarean,Doctor,Normal,0,0,0
+M-0473,2025,Tagbayagan,Purok 3,27,25-29,5,7,5,30.4,Over,High,0,Complete,0,Near,6,0,19,Cesarean,Doctor,Normal,0,0,0
+M-0474,2022,Sagmone,Purok 3,25,25-29,2,3,14,21.8,Normal,Elevated,0,Complete,0,Near,10,0,8,Cesarean,Doctor,Normal,0,0,0
+M-0475,2025,Wawa,Purok 3,21,20-24,0,1,7,23.6,Normal,Normal,0,Complete,0,Near,9,0,29,Cesarean,Midwife,Normal,0,0,0
+M-0476,2021,Tagbayagan,Purok 4,18,15-19,1,2,7,23.6,Normal,Normal,0,None,0,Near,10,0,19,Vaginal,Midwife,Normal,0,1,0
+M-0477,2021,Tagbayagan,Purok 4,17,15-19,0,1,6,17.3,Under,Normal,1,Complete,0,Far,5,0,7,Vaginal,Midwife,Normal,0,0,1
+M-0478,2022,Sagmone,Purok 3,25,25-29,2,3,15,27.3,Over,High,1,Complete,0,Mid,8,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0479,2022,Bayugan Road,Purok 1,34,30-34,4,6,15,22.9,Normal,Elevated,1,Complete,0,Near,8,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0480,2021,Del Monte,Purok 4,16,15-19,0,1,20,19.0,Normal,Normal,0,Complete,0,Far,6,0,14,Vaginal,Midwife,Normal,0,0,1
+M-0481,2025,Poblacion,Purok 3,33,30-34,5,6,9,23.9,Normal,Elevated,0,Complete,0,Mid,10,0,24,Vaginal,Nurse,Normal,1,0,0
+M-0482,2025,Bayugan Road,Purok 5,31,30-34,1,3,13,20.1,Normal,Normal,1,Complete,0,Near,8,0,34,Vaginal,Midwife,Normal,0,1,0
+M-0483,2022,Wawa,Purok 5,25,25-29,1,2,6,19.0,Normal,Normal,0,Complete,0,Mid,10,0,11,Vaginal,Nurse,Normal,0,0,0
+M-0484,2022,Del Monte,Purok 1,26,25-29,0,2,10,23.5,Normal,Normal,0,Complete,1,Mid,8,0,34,Vaginal,Midwife,Normal,0,0,0
+M-0485,2024,Poblacion,Purok 5,19,15-19,0,2,10,21.0,Normal,Normal,0,Partial,0,Far,4,0,14,Vaginal,Nurse,Normal,0,1,0
+M-0486,2025,Libertad,Purok 5,16,15-19,1,3,14,18.1,Under,Normal,1,Complete,0,Near,5,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0487,2022,Wawa,Purok 5,32,30-34,0,2,17,30.7,Over,Normal,0,Complete,0,Near,5,0,27,Cesarean,Nurse,Low,0,0,0
+M-0488,2024,Tagbayagan,Purok 3,33,30-34,2,3,16,21.6,Normal,Normal,0,Partial,0,Near,7,1,-2,Vaginal,Nurse,Normal,0,0,0
+M-0489,2021,Bayugan Road,Purok 2,28,25-29,3,5,8,21.9,Normal,Normal,0,Complete,0,Mid,8,0,24,Vaginal,Doctor,Normal,0,0,0
+M-0490,2023,Del Monte,Purok 4,15,15-19,1,2,16,17.2,Under,Normal,0,None,0,Near,9,0,19,Vaginal,Midwife,Normal,0,0,0
+M-0491,2025,Sagmone,Purok 5,30,30-34,4,6,12,29.2,Over,Normal,0,None,0,Mid,8,0,22,Vaginal,Doctor,Normal,0,1,0
+M-0492,2023,Maligaya,Purok 3,34,30-34,6,8,11,26.2,Over,Normal,0,Complete,0,Mid,9,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0493,2024,Bayugan Road,Purok 5,19,15-19,0,2,9,15.1,Under,Elevated,1,Complete,0,Mid,8,0,16,Vaginal,Nurse,Normal,0,0,0
+M-0494,2024,Maligaya,Purok 2,23,20-24,0,1,9,23.0,Normal,Normal,0,Partial,0,Near,8,0,32,Vaginal,Nurse,Normal,0,0,0
+M-0495,2024,Wawa,Purok 5,18,15-19,0,2,20,19.4,Normal,Normal,0,Complete,0,Far,6,1,-13,Vaginal,Midwife,Normal,0,0,0
+M-0496,2024,Libertad,Purok 1,18,15-19,1,3,13,17.2,Under,Normal,0,Complete,0,Near,8,1,-25,Cesarean,Doctor,Normal,0,1,1
+M-0497,2025,Tagbayagan,Purok 5,23,20-24,1,3,13,21.8,Normal,High,0,Complete,0,Near,6,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0498,2021,Tagbayagan,Purok 5,38,35+,7,8,11,24.8,Normal,Normal,1,Complete,0,Far,7,1,-6,Vaginal,Doctor,Normal,0,0,0
+M-0499,2025,Wawa,Purok 4,32,30-34,2,4,23,29.1,Over,Normal,0,Partial,0,Near,8,1,-14,Vaginal,Doctor,Normal,0,1,0
+M-0500,2025,Poblacion,Purok 4,36,35+,5,6,18,25.0,Over,Normal,0,Partial,0,Mid,9,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0501,2025,Wawa,Purok 3,24,20-24,1,2,9,23.0,Normal,Normal,0,None,1,Mid,8,0,17,Vaginal,Nurse,Low,0,0,0
+M-0502,2022,Poblacion,Purok 5,28,25-29,1,3,11,20.2,Normal,High,0,Partial,0,Mid,8,1,-11,Vaginal,Midwife,Normal,0,0,0
+M-0503,2023,Del Monte,Purok 1,24,20-24,1,2,11,23.8,Normal,Elevated,0,Partial,0,Near,8,0,0,Vaginal,Doctor,Low,1,0,0
+M-0504,2022,Sagmone,Purok 2,24,20-24,2,3,13,24.1,Normal,Normal,0,Complete,0,Near,10,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0505,2025,Bayugan Road,Purok 1,25,25-29,1,3,9,22.3,Normal,Normal,0,None,0,Near,8,0,17,Vaginal,Midwife,Normal,0,0,0
+M-0506,2023,Maligaya,Purok 2,36,35+,2,4,14,25.8,Over,High,0,None,0,Near,9,0,11,Vaginal,Midwife,Low,1,0,1
+M-0507,2022,Maligaya,Purok 3,32,30-34,3,4,19,23.8,Normal,Normal,0,Partial,0,Mid,8,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0508,2024,Tagbayagan,Purok 2,21,20-24,0,1,6,17.8,Under,Elevated,0,Partial,0,Near,8,1,-3,Vaginal,Doctor,Normal,0,0,0
+M-0509,2021,Bayugan Road,Purok 3,19,15-19,0,1,7,19.9,Normal,Normal,0,Complete,0,Mid,8,0,13,Cesarean,Nurse,Normal,0,0,0
+M-0510,2022,Bayugan Road,Purok 2,32,30-34,3,4,10,27.9,Over,Normal,0,Complete,0,Mid,9,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0511,2022,Wawa,Purok 2,24,20-24,0,2,10,15.0,Under,Normal,1,None,0,Far,6,0,21,Vaginal,Midwife,Normal,0,1,0
+M-0512,2022,Maligaya,Purok 3,27,25-29,1,2,21,23.1,Normal,Normal,0,Complete,0,Mid,8,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0513,2023,Wawa,Purok 2,32,30-34,4,6,17,28.8,Over,Normal,1,Complete,0,Mid,6,0,6,Vaginal,Midwife,Normal,1,1,1
+M-0514,2021,Wawa,Purok 5,23,20-24,3,4,16,19.0,Normal,Normal,1,Complete,0,Mid,9,1,-9,Vaginal,Midwife,Normal,0,1,0
+M-0515,2025,Sagmone,Purok 5,31,30-34,2,4,11,29.1,Over,High,0,Complete,0,Mid,9,0,7,Vaginal,Doctor,Normal,0,0,0
+M-0516,2023,Maligaya,Purok 5,24,20-24,1,3,11,21.9,Normal,Normal,0,Complete,0,Far,7,0,8,Cesarean,Midwife,Normal,0,0,0
+M-0517,2022,Maligaya,Purok 1,22,20-24,1,3,5,22.9,Normal,Normal,0,Complete,0,Mid,8,0,34,Vaginal,Nurse,Normal,0,0,0
+M-0518,2021,Bayugan Road,Purok 3,35,35+,3,4,16,23.3,Normal,Normal,0,Complete,0,Far,9,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0519,2025,Sagmone,Purok 4,32,30-34,2,3,14,27.1,Over,Normal,0,Complete,0,Mid,9,0,33,Cesarean,Doctor,Normal,0,0,0
+M-0520,2025,Maligaya,Purok 2,34,30-34,1,3,18,22.6,Normal,Normal,0,Complete,0,Near,10,0,22,Vaginal,Midwife,Normal,0,0,1
+M-0521,2023,Del Monte,Purok 2,22,20-24,0,1,11,21.0,Normal,Normal,0,Complete,0,Near,8,1,-19,Vaginal,Midwife,Normal,0,0,0
+M-0522,2022,Poblacion,Purok 4,32,30-34,1,3,11,24.0,Normal,Normal,0,Partial,0,Near,10,0,25,Vaginal,Midwife,Normal,0,1,0
+M-0523,2023,Sagmone,Purok 1,26,25-29,2,4,13,22.3,Normal,Elevated,0,Complete,0,Far,5,0,22,Vaginal,Doctor,Normal,0,1,0
+M-0524,2025,Poblacion,Purok 4,27,25-29,1,2,16,21.7,Normal,Normal,0,Complete,0,Near,10,0,28,Vaginal,Hilot,Low,0,0,0
+M-0525,2022,Libertad,Purok 3,26,25-29,0,1,5,21.2,Normal,Normal,0,Complete,0,Far,5,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0526,2024,Poblacion,Purok 4,34,30-34,1,2,15,27.9,Over,High,0,Complete,0,Near,9,0,3,Vaginal,Doctor,Normal,0,0,0
+M-0527,2025,Maligaya,Purok 4,36,35+,6,7,12,28.5,Over,Normal,0,Partial,0,Mid,5,0,17,Vaginal,Doctor,Normal,0,0,1
+M-0528,2024,Maligaya,Purok 3,26,25-29,1,2,7,20.6,Normal,Normal,0,Complete,0,Mid,9,0,0,Vaginal,Midwife,Normal,1,0,0
+M-0529,2025,Tagbayagan,Purok 3,37,35+,0,2,5,23.0,Normal,Normal,1,Complete,0,Near,8,0,1,Vaginal,Nurse,Normal,0,0,0
+M-0530,2025,Poblacion,Purok 1,36,35+,2,4,11,29.9,Over,Normal,0,Partial,0,Mid,7,1,-25,Vaginal,Midwife,Normal,0,0,0
+M-0531,2021,Del Monte,Purok 5,23,20-24,0,1,19,22.8,Normal,Elevated,0,Complete,0,Mid,8,0,2,Vaginal,Nurse,Normal,0,0,0
+M-0532,2022,Sagmone,Purok 1,26,25-29,0,2,20,15.0,Under,Elevated,1,Partial,0,Far,9,0,24,Vaginal,Doctor,Normal,1,0,0
+M-0533,2021,Sagmone,Purok 5,17,15-19,0,1,14,19.0,Normal,Normal,0,None,0,Far,7,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0534,2023,Libertad,Purok 5,23,20-24,1,2,21,20.4,Normal,Normal,0,Partial,0,Mid,6,0,32,Vaginal,Doctor,Normal,0,0,0
+M-0535,2023,Tagbayagan,Purok 4,26,25-29,1,3,12,23.6,Normal,Elevated,0,None,0,Near,10,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0536,2021,Del Monte,Purok 4,26,25-29,1,3,16,21.6,Normal,Normal,0,Complete,0,Mid,7,0,11,Vaginal,Doctor,Normal,0,0,0
+M-0537,2023,Tagbayagan,Purok 1,15,15-19,0,1,10,16.7,Under,Normal,1,Complete,0,Far,5,0,17,Vaginal,Nurse,Normal,1,0,1
+M-0538,2021,Bayugan Road,Purok 5,40,35+,4,5,10,26.9,Over,Normal,0,Complete,1,Mid,9,0,27,Vaginal,Doctor,Normal,0,0,0
+M-0539,2023,Wawa,Purok 3,18,15-19,0,2,9,18.5,Normal,Normal,0,Complete,0,Far,7,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0540,2022,Sagmone,Purok 2,21,20-24,1,2,5,23.8,Normal,Normal,0,Complete,0,Mid,10,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0541,2025,Libertad,Purok 4,35,35+,1,2,18,29.3,Over,High,0,Complete,0,Near,4,0,17,Vaginal,Doctor,Normal,1,0,1
+M-0542,2024,Wawa,Purok 3,38,35+,3,4,9,23.2,Normal,Normal,0,Complete,0,Mid,7,1,-25,Vaginal,Doctor,Normal,1,1,1
+M-0543,2024,Tagbayagan,Purok 2,21,20-24,4,5,8,23.1,Normal,Normal,0,Complete,0,Far,9,1,-25,Vaginal,Doctor,Low,0,0,0
+M-0544,2025,Tagbayagan,Purok 2,24,20-24,0,2,7,19.7,Normal,Elevated,0,Partial,0,Far,5,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0545,2021,Sagmone,Purok 1,38,35+,5,7,11,24.2,Normal,Elevated,0,Complete,0,Far,5,0,8,Vaginal,Doctor,Normal,0,0,0
+M-0546,2022,Poblacion,Purok 5,18,15-19,0,1,20,20.7,Normal,Normal,1,Complete,0,Far,4,0,5,Vaginal,Doctor,Normal,0,0,1
+M-0547,2024,Del Monte,Purok 4,41,35+,6,7,21,25.5,Over,Normal,0,Complete,0,Far,5,0,13,Cesarean,Doctor,Normal,1,0,1
+M-0548,2024,Maligaya,Purok 2,26,25-29,2,3,5,22.4,Normal,Normal,0,Partial,0,Mid,6,1,-8,Vaginal,Midwife,Normal,0,0,0
+M-0549,2021,Wawa,Purok 4,31,30-34,1,2,10,29.0,Over,Normal,0,Complete,0,Mid,9,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0550,2022,Maligaya,Purok 4,16,15-19,0,1,7,17.7,Under,Normal,1,Partial,0,Mid,6,0,28,Cesarean,Midwife,Normal,0,0,0
+M-0551,2022,Maligaya,Purok 1,27,25-29,3,5,16,19.7,Normal,Normal,0,Complete,0,Near,10,0,21,Vaginal,Nurse,Normal,0,0,0
+M-0552,2021,Maligaya,Purok 1,27,25-29,3,5,13,21.8,Normal,High,0,Complete,0,Near,9,0,24,Vaginal,Nurse,Normal,0,0,0
+M-0553,2024,Libertad,Purok 2,31,30-34,5,7,9,28.9,Over,High,0,None,0,Near,9,1,-13,Vaginal,Nurse,Normal,0,0,1
+M-0554,2021,Sagmone,Purok 1,22,20-24,1,2,12,21.3,Normal,Normal,0,Complete,0,Mid,9,1,-25,Cesarean,Midwife,Normal,0,0,0
+M-0555,2025,Wawa,Purok 5,36,35+,5,6,10,24.6,Normal,Normal,0,Complete,0,Near,5,0,7,Vaginal,Doctor,Normal,0,0,1
+M-0556,2023,Del Monte,Purok 1,25,25-29,1,2,19,22.0,Normal,Normal,0,Complete,0,Near,7,0,12,Vaginal,Nurse,Normal,0,0,0
+M-0557,2024,Bayugan Road,Purok 5,32,30-34,1,2,14,25.4,Over,Normal,0,Complete,0,Mid,8,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0558,2023,Poblacion,Purok 3,26,25-29,3,4,15,29.7,Over,Normal,0,Complete,0,Near,8,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0559,2025,Poblacion,Purok 1,38,35+,4,5,5,24.3,Normal,Normal,0,Complete,0,Near,10,1,-7,Cesarean,Midwife,Normal,0,0,0
+M-0560,2022,Bayugan Road,Purok 5,17,15-19,2,4,12,19.5,Normal,Normal,0,Complete,0,Mid,4,0,9,Cesarean,Doctor,Normal,0,1,1
+M-0561,2023,Wawa,Purok 1,19,15-19,0,1,21,20.7,Normal,Normal,0,None,0,Far,8,1,-15,Vaginal,Midwife,Normal,0,0,1
+M-0562,2021,Sagmone,Purok 5,34,30-34,1,2,18,23.7,Normal,Normal,0,Complete,0,Mid,10,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0563,2025,Wawa,Purok 1,35,35+,1,3,5,28.4,Over,High,0,Complete,0,Far,4,0,2,Vaginal,Doctor,Normal,0,1,1
+M-0564,2023,Poblacion,Purok 4,23,20-24,1,3,11,21.4,Normal,Normal,0,Partial,1,Mid,10,0,8,Vaginal,Doctor,Low,0,0,0
+M-0565,2021,Poblacion,Purok 2,27,25-29,0,2,7,21.1,Normal,Normal,0,Complete,0,Far,5,1,-2,Vaginal,Nurse,Normal,0,0,0
+M-0566,2025,Tagbayagan,Purok 3,30,30-34,3,4,20,31.3,Over,Normal,1,None,0,Near,8,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0567,2025,Poblacion,Purok 5,31,30-34,4,5,13,31.0,Over,Normal,0,Complete,0,Near,6,0,12,Vaginal,Nurse,Normal,0,0,0
+M-0568,2021,Poblacion,Purok 4,38,35+,6,7,9,24.8,Normal,Normal,1,Partial,0,Mid,10,0,1,Cesarean,Doctor,Normal,0,1,0
+M-0569,2025,Del Monte,Purok 2,24,20-24,3,4,12,21.8,Normal,Normal,0,None,0,Near,5,0,23,Vaginal,Nurse,Normal,0,0,0
+M-0570,2024,Wawa,Purok 1,28,25-29,0,2,5,23.1,Normal,Normal,0,Complete,0,Near,6,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0571,2022,Libertad,Purok 2,22,20-24,2,4,7,22.1,Normal,Normal,0,Partial,0,Near,7,0,7,Vaginal,Nurse,Normal,0,0,0
+M-0572,2024,Poblacion,Purok 5,37,35+,7,9,12,23.7,Normal,Normal,0,Partial,0,Near,10,0,30,Vaginal,Nurse,Low,0,0,0
+M-0573,2024,Tagbayagan,Purok 3,39,35+,7,9,16,24.6,Normal,Normal,0,Partial,0,Near,10,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0574,2023,Tagbayagan,Purok 4,33,30-34,0,1,5,27.7,Over,Normal,0,Complete,0,Far,7,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0575,2024,Tagbayagan,Purok 3,37,35+,5,6,10,29.0,Over,Elevated,1,Complete,0,Mid,10,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0576,2021,Wawa,Purok 3,29,25-29,0,2,17,28.9,Over,High,1,Complete,0,Far,6,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0577,2025,Maligaya,Purok 1,27,25-29,2,4,5,29.6,Over,Normal,0,None,1,Mid,9,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0578,2025,Wawa,Purok 1,22,20-24,0,2,13,20.9,Normal,Normal,0,Complete,0,Mid,10,0,0,Vaginal,Midwife,Normal,0,1,0
+M-0579,2022,Bayugan Road,Purok 4,27,25-29,1,3,12,23.3,Normal,Normal,0,Complete,0,Mid,8,0,0,Vaginal,Midwife,Normal,0,0,0
+M-0580,2023,Tagbayagan,Purok 2,27,25-29,1,2,20,20.4,Normal,Normal,0,None,1,Mid,7,0,14,Vaginal,Midwife,Normal,0,1,0
+M-0581,2022,Sagmone,Purok 2,25,25-29,1,2,11,21.0,Normal,Normal,0,Complete,0,Near,9,0,32,Vaginal,Nurse,Normal,0,0,0
+M-0582,2022,Tagbayagan,Purok 2,21,20-24,1,3,11,21.0,Normal,Normal,0,Complete,0,Near,9,1,-24,Vaginal,Doctor,Low,0,0,0
+M-0583,2022,Libertad,Purok 4,38,35+,0,1,16,22.1,Normal,Normal,1,Complete,0,Mid,6,0,26,Vaginal,Nurse,Normal,0,1,1
+M-0584,2025,Libertad,Purok 5,21,20-24,1,3,6,23.8,Normal,Normal,0,Partial,0,Near,10,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0585,2024,Sagmone,Purok 4,40,35+,3,4,11,22.3,Normal,Normal,0,Complete,0,Mid,8,1,-21,Vaginal,Midwife,Normal,0,0,0
+M-0586,2025,Tagbayagan,Purok 4,45,35+,4,5,10,22.7,Normal,Normal,1,Complete,0,Near,8,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0587,2024,Libertad,Purok 5,26,25-29,1,2,11,24.3,Normal,Normal,0,Complete,0,Far,7,1,-29,Vaginal,Nurse,Normal,0,0,0
+M-0588,2024,Maligaya,Purok 3,38,35+,7,9,16,23.0,Normal,Normal,0,Complete,0,Mid,8,0,17,Vaginal,Midwife,Normal,0,0,0
+M-0589,2021,Tagbayagan,Purok 1,17,15-19,1,2,14,17.2,Under,Normal,1,Complete,0,Far,7,0,23,Vaginal,Doctor,Normal,0,0,1
+M-0590,2025,Sagmone,Purok 3,19,15-19,0,1,9,20.2,Normal,Normal,0,Complete,0,Near,9,0,23,Vaginal,Midwife,Normal,0,1,0
+M-0591,2024,Bayugan Road,Purok 5,29,25-29,4,6,13,30.0,Over,Normal,0,Partial,0,Mid,8,0,29,Vaginal,Midwife,Normal,0,1,0
+M-0592,2021,Sagmone,Purok 4,15,15-19,0,1,19,19.0,Normal,Normal,1,Complete,0,Far,7,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0593,2021,Wawa,Purok 2,15,15-19,0,1,8,18.8,Normal,Elevated,1,Complete,0,Mid,10,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0594,2024,Tagbayagan,Purok 2,42,35+,3,5,13,25.0,Over,Normal,0,Complete,0,Near,9,0,5,Cesarean,Midwife,Normal,0,1,0
+M-0595,2022,Tagbayagan,Purok 5,26,25-29,1,3,11,22.1,Normal,Normal,0,Complete,0,Mid,9,0,10,Vaginal,Nurse,Normal,0,0,0
+M-0596,2022,Del Monte,Purok 1,32,30-34,1,3,12,27.6,Over,Normal,0,Partial,0,Mid,6,0,12,Vaginal,Midwife,Normal,0,0,0
+M-0597,2022,Tagbayagan,Purok 5,18,15-19,1,2,5,16.0,Under,Normal,0,Complete,1,Far,3,0,12,Cesarean,Midwife,Normal,0,0,0
+M-0598,2025,Del Monte,Purok 4,24,20-24,0,2,18,24.3,Normal,Normal,0,None,1,Far,9,0,3,Vaginal,Midwife,Normal,0,0,0
+M-0599,2022,Libertad,Purok 5,22,20-24,0,1,9,18.9,Normal,Normal,1,Partial,0,Mid,9,0,3,Vaginal,Hilot,Normal,0,0,0
+M-0600,2022,Libertad,Purok 2,36,35+,5,7,17,22.8,Normal,Normal,1,Partial,0,Far,4,0,15,Vaginal,Doctor,Normal,0,1,1
+M-0601,2022,Maligaya,Purok 4,33,30-34,0,1,9,28.6,Over,Normal,0,Partial,0,Mid,9,0,25,Vaginal,Doctor,Low,1,0,0
+M-0602,2021,Bayugan Road,Purok 2,18,15-19,0,2,9,17.0,Under,Normal,0,Complete,0,Mid,9,0,31,Vaginal,Doctor,Normal,0,1,1
+M-0603,2021,Poblacion,Purok 1,17,15-19,0,2,17,15.5,Under,Normal,0,None,0,Far,7,0,32,Cesarean,Nurse,Normal,1,0,1
+M-0604,2023,Maligaya,Purok 3,31,30-34,3,4,16,24.3,Normal,Normal,0,Partial,0,Mid,10,0,16,Vaginal,Midwife,Normal,0,1,0
+M-0605,2021,Del Monte,Purok 5,19,15-19,1,2,13,21.3,Normal,Normal,0,Complete,0,Mid,4,0,31,Vaginal,Doctor,Normal,0,1,1
+M-0606,2024,Del Monte,Purok 2,30,30-34,1,3,15,26.8,Over,Normal,0,Complete,0,Near,5,0,15,Vaginal,Nurse,Normal,1,0,1
+M-0607,2023,Maligaya,Purok 1,31,30-34,3,5,11,25.8,Over,Normal,0,Complete,0,Near,4,1,-24,Vaginal,Midwife,Normal,0,0,0
+M-0608,2023,Del Monte,Purok 5,15,15-19,0,2,12,14.7,Under,Normal,1,Partial,0,Far,5,0,7,Vaginal,Midwife,Normal,0,1,1
+M-0609,2022,Sagmone,Purok 5,18,15-19,0,2,9,16.8,Under,Normal,1,Complete,0,Far,8,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0610,2024,Maligaya,Purok 5,25,25-29,0,2,16,21.8,Normal,Normal,0,Partial,0,Mid,10,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0611,2023,Bayugan Road,Purok 5,29,25-29,4,5,9,22.4,Normal,Normal,0,Complete,0,Near,9,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0612,2021,Bayugan Road,Purok 5,28,25-29,1,2,19,29.7,Over,Normal,0,Complete,0,Far,6,0,32,Cesarean,Midwife,Low,0,0,0
+M-0613,2023,Sagmone,Purok 5,26,25-29,2,4,11,21.9,Normal,Normal,0,Complete,0,Near,7,0,19,Vaginal,Midwife,Low,0,0,0
+M-0614,2021,Bayugan Road,Purok 5,20,20-24,0,1,12,18.5,Normal,Normal,1,Complete,0,Mid,7,0,10,Vaginal,Doctor,Normal,0,0,0
+M-0615,2023,Libertad,Purok 4,27,25-29,5,7,15,28.2,Over,Normal,1,Complete,0,Mid,8,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0616,2023,Bayugan Road,Purok 2,19,15-19,0,1,12,16.1,Under,Normal,1,Partial,0,Mid,4,0,25,Vaginal,Doctor,Normal,0,1,1
+M-0617,2023,Del Monte,Purok 3,39,35+,4,5,11,24.2,Normal,Normal,0,Complete,0,Near,10,0,21,Vaginal,Midwife,Normal,0,0,0
+M-0618,2022,Del Monte,Purok 2,27,25-29,0,1,12,19.7,Normal,Normal,0,None,0,Mid,6,0,1,Cesarean,Midwife,Normal,0,0,0
+M-0619,2023,Maligaya,Purok 3,25,25-29,1,3,16,23.0,Normal,Normal,0,Partial,0,Near,8,1,-10,Vaginal,Midwife,Normal,0,0,0
+M-0620,2024,Libertad,Purok 4,24,20-24,0,1,9,20.3,Normal,Normal,0,Partial,0,Near,5,0,4,Vaginal,Nurse,Normal,0,0,0
+M-0621,2025,Maligaya,Purok 2,23,20-24,0,1,11,23.7,Normal,Normal,0,Complete,1,Near,8,0,33,Vaginal,Midwife,Normal,0,1,0
+M-0622,2025,Bayugan Road,Purok 1,32,30-34,2,4,12,27.9,Over,High,1,Partial,0,Mid,8,0,10,Vaginal,Doctor,Low,0,0,0
+M-0623,2021,Tagbayagan,Purok 4,32,30-34,0,1,16,30.4,Over,High,0,None,0,Mid,7,0,16,Vaginal,Nurse,Normal,0,1,0
+M-0624,2024,Wawa,Purok 5,27,25-29,2,4,12,20.0,Normal,Elevated,0,Partial,0,Near,7,0,31,Vaginal,Doctor,Normal,0,1,0
+M-0625,2021,Libertad,Purok 5,19,15-19,2,4,20,16.3,Under,Elevated,1,Complete,0,Near,6,0,34,Vaginal,Midwife,Normal,0,1,1
+M-0626,2023,Wawa,Purok 1,28,25-29,2,3,11,22.7,Normal,Normal,0,Partial,0,Mid,7,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0627,2024,Tagbayagan,Purok 3,31,30-34,6,8,11,30.6,Over,Normal,0,Complete,1,Near,8,0,30,Vaginal,Doctor,Normal,0,1,0
+M-0628,2023,Del Monte,Purok 3,39,35+,2,3,11,27.0,Over,Normal,0,Complete,0,Mid,10,0,25,Vaginal,Doctor,Normal,0,0,0
+M-0629,2025,Tagbayagan,Purok 3,28,25-29,2,3,6,22.1,Normal,Normal,0,Partial,1,Mid,8,0,21,Cesarean,Doctor,Normal,0,0,0
+M-0630,2025,Bayugan Road,Purok 4,33,30-34,1,3,7,27.3,Over,Normal,1,Partial,0,Mid,9,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0631,2025,Del Monte,Purok 3,15,15-19,0,1,10,17.0,Under,Normal,0,Complete,0,Far,4,0,24,Vaginal,Midwife,Normal,1,0,1
+M-0632,2024,Sagmone,Purok 5,30,30-34,1,2,17,24.0,Normal,Normal,0,Complete,0,Mid,7,1,-21,Cesarean,Doctor,Normal,0,0,0
+M-0633,2024,Wawa,Purok 5,37,35+,5,6,12,22.3,Normal,Normal,0,None,0,Near,8,0,15,Cesarean,Doctor,Low,0,0,0
+M-0634,2025,Tagbayagan,Purok 4,20,20-24,0,2,10,22.8,Normal,High,1,Complete,0,Mid,10,0,20,Vaginal,Hilot,Normal,0,1,0
+M-0635,2022,Del Monte,Purok 3,29,25-29,0,1,18,24.3,Normal,High,0,Complete,0,Near,8,0,7,Vaginal,Doctor,Normal,0,1,0
+M-0636,2022,Libertad,Purok 3,33,30-34,0,1,19,26.5,Over,Normal,0,Partial,0,Near,9,1,-22,Vaginal,Midwife,Normal,0,1,0
+M-0637,2022,Maligaya,Purok 5,35,35+,7,9,18,24.8,Normal,Normal,0,Partial,0,Near,7,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0638,2024,Tagbayagan,Purok 2,34,30-34,3,4,8,21.6,Normal,Normal,0,Complete,0,Mid,4,0,10,Vaginal,Doctor,Normal,0,0,0
+M-0639,2022,Sagmone,Purok 5,29,25-29,0,1,10,22.8,Normal,Normal,0,Complete,0,Near,7,0,17,Vaginal,Midwife,Normal,0,0,0
+M-0640,2021,Sagmone,Purok 3,22,20-24,1,2,20,23.6,Normal,Normal,0,Complete,0,Mid,10,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0641,2024,Tagbayagan,Purok 1,22,20-24,3,5,13,21.1,Normal,Normal,0,Complete,1,Near,9,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0642,2024,Libertad,Purok 4,32,30-34,2,4,11,26.8,Over,Normal,0,Partial,0,Mid,10,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0643,2023,Poblacion,Purok 2,20,20-24,0,2,15,16.6,Under,Normal,1,Partial,0,Far,6,1,-2,Vaginal,Doctor,Normal,0,0,0
+M-0644,2025,Bayugan Road,Purok 3,33,30-34,6,7,17,26.8,Over,Normal,0,Complete,0,Mid,4,0,19,Vaginal,Midwife,Low,0,0,0
+M-0645,2024,Maligaya,Purok 5,21,20-24,0,2,9,17.3,Under,Normal,1,Complete,0,Far,3,0,10,Vaginal,Doctor,Normal,0,1,1
+M-0646,2025,Libertad,Purok 4,19,15-19,0,2,13,17.7,Under,Normal,0,Complete,0,Far,5,0,7,Vaginal,Midwife,Normal,0,0,1
+M-0647,2022,Poblacion,Purok 4,27,25-29,1,3,16,21.4,Normal,Normal,0,Complete,0,Mid,8,0,33,Vaginal,Nurse,Normal,0,0,0
+M-0648,2021,Maligaya,Purok 1,18,15-19,1,2,7,20.5,Normal,Normal,1,Complete,0,Far,6,0,14,Vaginal,Doctor,Normal,0,0,0
+M-0649,2022,Sagmone,Purok 5,19,15-19,1,3,12,16.2,Under,High,1,Complete,0,Far,3,0,33,Vaginal,Doctor,Normal,0,0,1
+M-0650,2025,Libertad,Purok 2,19,15-19,1,2,7,20.0,Normal,Normal,0,Partial,0,Near,10,0,2,Cesarean,Midwife,Normal,0,0,0
+M-0651,2025,Sagmone,Purok 1,37,35+,3,5,8,22.1,Normal,Normal,1,Complete,0,Far,6,0,3,Vaginal,Hilot,Normal,0,0,0
+M-0652,2021,Tagbayagan,Purok 5,27,25-29,0,2,9,22.1,Normal,Normal,1,Partial,0,Near,8,0,16,Cesarean,Midwife,Normal,0,0,0
+M-0653,2025,Wawa,Purok 1,20,20-24,0,1,14,19.6,Normal,Normal,1,Complete,0,Far,7,0,27,Vaginal,Doctor,Normal,0,0,0
+M-0654,2023,Maligaya,Purok 2,25,25-29,1,2,11,24.0,Normal,Normal,0,Partial,0,Near,7,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0655,2025,Wawa,Purok 1,28,25-29,1,3,9,27.7,Over,High,0,None,0,Near,7,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0656,2024,Sagmone,Purok 4,19,15-19,0,1,12,18.5,Normal,Normal,0,Complete,0,Far,6,0,4,Vaginal,Doctor,Normal,0,0,0
+M-0657,2021,Libertad,Purok 5,18,15-19,0,2,7,18.3,Under,Normal,1,Complete,0,Far,9,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0658,2023,Poblacion,Purok 3,32,30-34,5,7,14,27.5,Over,High,0,Partial,0,Near,10,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0659,2021,Sagmone,Purok 5,38,35+,0,1,17,29.6,Over,High,0,Complete,0,Mid,10,0,9,Cesarean,Midwife,Normal,0,0,0
+M-0660,2022,Libertad,Purok 5,23,20-24,1,3,12,25.4,Over,Normal,0,Complete,0,Mid,7,0,22,Cesarean,Midwife,Normal,0,1,0
+M-0661,2024,Sagmone,Purok 5,26,25-29,3,5,11,22.8,Normal,Normal,0,Complete,0,Mid,6,1,-29,Cesarean,Hilot,Normal,0,0,0
+M-0662,2024,Poblacion,Purok 1,22,20-24,0,1,14,18.5,Normal,Normal,1,None,0,Near,10,0,32,Vaginal,Doctor,Normal,0,0,0
+M-0663,2024,Sagmone,Purok 2,36,35+,6,7,5,25.2,Over,Normal,0,Complete,0,Mid,9,0,3,Cesarean,Midwife,Normal,0,0,0
+M-0664,2024,Wawa,Purok 2,32,30-34,1,2,14,19.4,Normal,Normal,0,Complete,0,Far,7,0,24,Vaginal,Doctor,Low,0,1,0
+M-0665,2021,Libertad,Purok 4,35,35+,2,3,26,24.8,Normal,Elevated,0,Complete,0,Near,7,0,11,Vaginal,Doctor,Normal,0,1,0
+M-0666,2023,Maligaya,Purok 5,26,25-29,0,2,11,20.2,Normal,Normal,1,Partial,0,Near,6,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0667,2023,Wawa,Purok 2,22,20-24,1,3,11,20.9,Normal,Normal,0,Complete,1,Mid,9,0,16,Vaginal,Doctor,Normal,0,0,0
+M-0668,2023,Wawa,Purok 4,24,20-24,1,3,15,25.9,Over,Normal,0,None,0,Near,8,0,26,Vaginal,Midwife,Normal,0,1,1
+M-0669,2022,Maligaya,Purok 1,26,25-29,1,2,19,21.5,Normal,Normal,0,Partial,0,Far,5,1,-7,Vaginal,Midwife,Normal,0,0,0
+M-0670,2024,Tagbayagan,Purok 3,39,35+,2,4,16,22.7,Normal,Normal,0,Complete,0,Mid,7,0,9,Cesarean,Doctor,Normal,0,0,0
+M-0671,2024,Del Monte,Purok 4,20,20-24,0,2,5,19.6,Normal,Normal,1,Complete,0,Mid,10,0,17,Vaginal,Doctor,Normal,0,1,0
+M-0672,2023,Sagmone,Purok 2,23,20-24,0,2,15,15.8,Under,Normal,1,Partial,0,Far,3,1,-4,Vaginal,Doctor,Normal,0,1,1
+M-0673,2021,Del Monte,Purok 1,25,25-29,3,4,24,21.2,Normal,Normal,0,Partial,0,Near,10,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0674,2021,Tagbayagan,Purok 3,17,15-19,0,2,15,19.7,Normal,Normal,1,Complete,0,Mid,8,0,0,Vaginal,Nurse,Normal,0,0,0
+M-0675,2022,Wawa,Purok 4,27,25-29,0,2,7,17.6,Under,Elevated,0,Complete,0,Mid,7,1,-5,Vaginal,Midwife,Normal,0,0,0
+M-0676,2023,Tagbayagan,Purok 5,20,20-24,0,1,13,14.7,Under,Elevated,0,Complete,0,Far,7,0,2,Vaginal,Doctor,Normal,0,0,0
+M-0677,2025,Wawa,Purok 4,16,15-19,0,2,6,18.5,Normal,High,0,Complete,1,Far,6,0,21,Vaginal,Midwife,Normal,0,0,0
+M-0678,2024,Wawa,Purok 4,29,25-29,4,5,18,27.8,Over,High,0,Complete,0,Mid,8,0,21,Vaginal,Doctor,Normal,0,0,1
+M-0679,2023,Poblacion,Purok 3,33,30-34,3,5,8,26.8,Over,Normal,1,Complete,0,Near,9,0,29,Vaginal,Hilot,Normal,0,0,0
+M-0680,2022,Bayugan Road,Purok 5,34,30-34,2,4,12,27.4,Over,Normal,0,Complete,0,Mid,10,0,6,Vaginal,Midwife,Low,0,0,0
+M-0681,2021,Libertad,Purok 5,17,15-19,0,2,8,19.4,Normal,Normal,1,Partial,0,Near,8,0,27,Vaginal,Doctor,Normal,0,0,0
+M-0682,2021,Sagmone,Purok 5,25,25-29,1,3,10,25.2,Over,Normal,0,Partial,0,Mid,7,0,24,Vaginal,Doctor,Normal,0,0,0
+M-0683,2021,Poblacion,Purok 5,25,25-29,3,4,19,20.5,Normal,Normal,0,Partial,0,Mid,8,0,23,Vaginal,Midwife,Normal,0,0,0
+M-0684,2025,Poblacion,Purok 3,38,35+,2,4,12,23.7,Normal,High,0,Partial,0,Near,5,0,22,Vaginal,Midwife,Normal,0,1,1
+M-0685,2021,Sagmone,Purok 5,28,25-29,1,2,9,29.2,Over,High,1,Partial,0,Far,9,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0686,2025,Sagmone,Purok 4,28,25-29,2,4,7,27.0,Over,Normal,0,Complete,0,Near,10,0,2,Cesarean,Midwife,Normal,0,0,0
+M-0687,2023,Maligaya,Purok 4,32,30-34,0,1,5,29.0,Over,Normal,0,Partial,0,Far,6,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0688,2024,Maligaya,Purok 4,20,20-24,0,1,6,17.1,Under,Normal,1,Complete,0,Far,3,0,13,Vaginal,Nurse,Normal,0,1,1
+M-0689,2025,Maligaya,Purok 1,37,35+,3,5,13,23.6,Normal,Normal,0,Complete,0,Near,10,0,3,Vaginal,Doctor,Normal,0,0,0
+M-0690,2024,Sagmone,Purok 5,22,20-24,1,2,16,22.1,Normal,Normal,0,None,0,Mid,8,0,21,Vaginal,Doctor,Normal,1,1,0
+M-0691,2021,Poblacion,Purok 2,38,35+,2,4,9,24.1,Normal,High,1,None,0,Far,4,0,33,Vaginal,Doctor,Normal,1,1,1
+M-0692,2025,Sagmone,Purok 4,23,20-24,0,2,19,22.3,Normal,Normal,0,Complete,0,Mid,10,0,24,Cesarean,Doctor,Normal,0,0,0
+M-0693,2021,Del Monte,Purok 5,23,20-24,1,2,9,20.9,Normal,Normal,0,Partial,0,Mid,7,0,8,Vaginal,Doctor,Normal,0,1,0
+M-0694,2023,Del Monte,Purok 1,22,20-24,2,3,11,21.0,Normal,Normal,0,Complete,1,Near,7,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0695,2024,Libertad,Purok 2,35,35+,3,5,7,28.3,Over,Normal,0,Complete,0,Near,8,0,29,Vaginal,Midwife,Low,0,0,0
+M-0696,2022,Sagmone,Purok 5,27,25-29,1,3,16,21.9,Normal,Normal,0,Complete,0,Near,6,0,11,Vaginal,Doctor,Normal,0,0,0
+M-0697,2024,Libertad,Purok 2,20,20-24,0,1,21,16.7,Under,Normal,1,Complete,0,Far,7,0,18,Vaginal,Nurse,Normal,0,0,0
+M-0698,2024,Tagbayagan,Purok 4,22,20-24,2,4,5,18.1,Under,Elevated,0,Partial,0,Mid,7,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0699,2025,Wawa,Purok 3,34,30-34,1,3,10,18.7,Normal,Normal,0,Complete,0,Near,7,0,5,Vaginal,Hilot,Normal,0,1,0
+M-0700,2025,Tagbayagan,Purok 5,20,20-24,1,2,18,20.7,Normal,Elevated,0,Complete,0,Near,7,0,12,Vaginal,Doctor,Normal,0,0,0
+M-0701,2022,Sagmone,Purok 3,34,30-34,1,3,5,23.5,Normal,Normal,0,None,0,Mid,7,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0702,2024,Del Monte,Purok 3,34,30-34,5,7,15,22.5,Normal,Normal,0,Complete,0,Far,5,0,0,Vaginal,Midwife,Normal,0,0,0
+M-0703,2025,Maligaya,Purok 1,22,20-24,1,2,17,24.9,Normal,High,0,Complete,0,Near,8,1,-4,Vaginal,Midwife,Normal,0,0,0
+M-0704,2021,Sagmone,Purok 3,28,25-29,3,5,12,28.5,Over,High,0,Complete,0,Mid,8,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0705,2024,Maligaya,Purok 3,24,20-24,1,3,14,22.3,Normal,Normal,1,Complete,0,Near,8,0,9,Vaginal,Midwife,Normal,1,0,0
+M-0706,2025,Wawa,Purok 4,32,30-34,2,4,20,23.1,Normal,Normal,0,Complete,0,Mid,10,0,8,Vaginal,Midwife,Normal,0,1,1
+M-0707,2021,Tagbayagan,Purok 4,37,35+,5,6,21,24.0,Normal,Normal,0,Partial,0,Near,8,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0708,2024,Poblacion,Purok 4,25,25-29,2,3,12,19.8,Normal,Normal,0,None,0,Near,9,0,4,Vaginal,Hilot,Normal,0,0,0
+M-0709,2021,Tagbayagan,Purok 3,38,35+,6,7,10,23.7,Normal,Normal,0,Complete,1,Near,9,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0710,2023,Poblacion,Purok 1,27,25-29,1,3,8,20.3,Normal,Normal,0,Complete,0,Near,8,0,9,Vaginal,Midwife,Low,0,0,0
+M-0711,2025,Libertad,Purok 2,27,25-29,1,3,16,21.5,Normal,Normal,0,Complete,0,Mid,8,0,22,Vaginal,Midwife,Normal,1,0,0
+M-0712,2025,Poblacion,Purok 3,17,15-19,0,1,6,14.5,Under,Normal,1,Partial,0,Far,4,0,28,Vaginal,Midwife,Normal,0,1,1
+M-0713,2024,Del Monte,Purok 5,25,25-29,0,2,11,15.5,Under,Elevated,0,Complete,0,Near,8,0,16,Vaginal,Midwife,Normal,0,0,0
+M-0714,2024,Libertad,Purok 4,19,15-19,0,2,12,20.1,Normal,Normal,1,Complete,1,Far,6,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0715,2022,Libertad,Purok 5,25,25-29,3,4,10,30.0,Over,Normal,0,None,0,Near,7,0,6,Vaginal,Doctor,Normal,0,0,0
+M-0716,2025,Del Monte,Purok 5,22,20-24,1,2,13,24.4,Normal,Normal,0,Complete,0,Near,8,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0717,2024,Wawa,Purok 1,15,15-19,0,1,24,20.0,Normal,Normal,1,Complete,0,Far,3,1,-9,Vaginal,Nurse,Normal,0,0,0
+M-0718,2025,Tagbayagan,Purok 1,31,30-34,2,4,11,29.7,Over,Normal,0,Complete,0,Near,10,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0719,2024,Maligaya,Purok 3,25,25-29,1,2,10,21.2,Normal,Normal,0,Complete,0,Near,10,0,34,Vaginal,Nurse,Normal,0,0,0
+M-0720,2021,Libertad,Purok 2,24,20-24,1,3,17,20.1,Normal,Normal,0,None,0,Near,8,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0721,2023,Libertad,Purok 5,37,35+,2,4,13,30.6,Over,High,0,Complete,0,Far,8,0,26,Vaginal,Nurse,Normal,0,0,0
+M-0722,2024,Bayugan Road,Purok 3,20,20-24,1,3,18,17.6,Under,Normal,0,Complete,0,Far,8,0,28,Cesarean,Nurse,Normal,0,0,0
+M-0723,2024,Libertad,Purok 1,21,20-24,0,1,13,22.0,Normal,Normal,0,Complete,0,Near,6,0,15,Vaginal,Nurse,Normal,0,0,0
+M-0724,2022,Wawa,Purok 2,22,20-24,2,4,11,21.3,Normal,Normal,0,Complete,0,Mid,9,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0725,2021,Tagbayagan,Purok 2,15,15-19,0,1,5,21.1,Normal,Normal,0,Complete,0,Mid,7,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0726,2025,Tagbayagan,Purok 1,25,25-29,0,1,5,21.7,Normal,Elevated,1,Partial,0,Mid,10,1,-18,Vaginal,Nurse,Normal,0,1,0
+M-0727,2025,Libertad,Purok 2,19,15-19,0,1,5,19.9,Normal,Normal,1,Complete,0,Far,4,1,-8,Vaginal,Doctor,Normal,1,0,1
+M-0728,2025,Bayugan Road,Purok 3,15,15-19,0,2,14,20.6,Normal,Elevated,0,None,0,Far,8,1,-9,Vaginal,Midwife,Normal,1,0,0
+M-0729,2024,Tagbayagan,Purok 5,18,15-19,1,3,6,15.7,Under,Normal,1,Partial,0,Far,4,1,-14,Vaginal,Midwife,Normal,0,1,1
+M-0730,2025,Bayugan Road,Purok 4,36,35+,4,5,18,23.1,Normal,Normal,0,Complete,0,Near,10,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0731,2023,Sagmone,Purok 1,18,15-19,0,1,12,15.6,Under,Elevated,0,Partial,1,Far,6,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0732,2024,Bayugan Road,Purok 3,16,15-19,0,2,11,15.3,Under,Normal,1,Partial,0,Mid,8,0,23,Vaginal,Midwife,Normal,0,0,1
+M-0733,2023,Bayugan Road,Purok 4,29,25-29,2,4,8,29.7,Over,High,0,Partial,0,Mid,9,0,12,Vaginal,Doctor,Normal,0,0,0
+M-0734,2024,Maligaya,Purok 2,35,35+,5,6,15,23.6,Normal,Normal,0,Complete,0,Mid,9,1,-11,Vaginal,Midwife,Normal,0,0,0
+M-0735,2021,Wawa,Purok 3,36,35+,4,5,8,24.1,Normal,High,1,Complete,0,Far,5,1,-17,Vaginal,Midwife,Normal,0,1,1
+M-0736,2022,Maligaya,Purok 5,20,20-24,0,2,8,18.5,Normal,Normal,1,Complete,0,Far,3,1,-22,Vaginal,Midwife,Normal,0,0,1
+M-0737,2022,Poblacion,Purok 1,39,35+,5,7,17,20.7,Normal,Normal,0,Partial,0,Mid,4,0,10,Vaginal,Nurse,Normal,0,0,0
+M-0738,2023,Wawa,Purok 3,35,35+,2,3,14,26.3,Over,Normal,0,Complete,0,Near,10,0,25,Vaginal,Doctor,Normal,0,0,0
+M-0739,2025,Sagmone,Purok 4,24,20-24,1,3,11,21.4,Normal,Normal,0,Complete,0,Near,7,0,19,Cesarean,Doctor,Normal,0,0,0
+M-0740,2021,Del Monte,Purok 4,20,20-24,0,2,15,18.5,Normal,Normal,0,Complete,0,Mid,10,0,21,Vaginal,Doctor,Low,0,0,0
+M-0741,2024,Libertad,Purok 5,33,30-34,4,5,12,29.6,Over,Normal,0,Complete,0,Near,9,0,0,Vaginal,Doctor,Normal,0,1,0
+M-0742,2025,Del Monte,Purok 2,30,30-34,3,5,14,31.0,Over,High,0,Partial,0,Near,10,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0743,2024,Maligaya,Purok 3,21,20-24,1,3,8,17.3,Under,Elevated,0,Partial,0,Near,9,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0744,2024,Libertad,Purok 5,22,20-24,0,1,21,14.5,Under,Normal,0,Partial,0,Far,3,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0745,2021,Maligaya,Purok 5,23,20-24,1,2,9,17.6,Under,High,1,Complete,0,Near,9,1,-25,Vaginal,Doctor,Normal,0,0,0
+M-0746,2024,Sagmone,Purok 5,31,30-34,2,3,19,22.4,Normal,Normal,0,Complete,0,Near,7,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0747,2022,Wawa,Purok 4,16,15-19,1,2,11,15.6,Under,Normal,0,Partial,0,Far,6,0,22,Cesarean,Nurse,Normal,0,0,1
+M-0748,2022,Wawa,Purok 2,31,30-34,2,4,16,28.8,Over,High,0,Complete,0,Far,7,0,22,Vaginal,Doctor,Normal,0,0,0
+M-0749,2025,Bayugan Road,Purok 2,25,25-29,1,3,15,21.4,Normal,Normal,0,Partial,0,Near,9,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0750,2024,Tagbayagan,Purok 4,25,25-29,1,3,17,19.6,Normal,Normal,0,Complete,0,Near,8,0,20,Vaginal,Doctor,Low,0,0,0
+M-0751,2025,Sagmone,Purok 2,23,20-24,4,6,8,23.2,Normal,Normal,0,Complete,0,Mid,7,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0752,2023,Del Monte,Purok 4,26,25-29,5,6,17,27.5,Over,Normal,0,Complete,1,Mid,7,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0753,2022,Maligaya,Purok 3,19,15-19,0,2,20,16.8,Under,Normal,1,Partial,0,Far,1,0,27,Vaginal,Nurse,Normal,0,0,1
+M-0754,2025,Del Monte,Purok 3,34,30-34,4,5,11,23.2,Normal,Normal,0,Complete,0,Far,3,0,33,Vaginal,Doctor,Normal,0,0,1
+M-0755,2024,Libertad,Purok 2,36,35+,3,4,12,26.2,Over,Normal,0,Partial,0,Mid,6,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0756,2025,Wawa,Purok 4,28,25-29,6,7,10,28.4,Over,Normal,0,Complete,0,Far,2,1,-12,Vaginal,Midwife,Normal,0,1,1
+M-0757,2021,Poblacion,Purok 3,21,20-24,0,2,10,22.1,Normal,Normal,1,Complete,0,Near,8,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0758,2023,Libertad,Purok 2,26,25-29,2,4,20,21.2,Normal,Normal,0,Partial,0,Near,9,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0759,2025,Tagbayagan,Purok 2,19,15-19,0,1,7,18.3,Under,Elevated,0,Complete,0,Far,4,0,26,Vaginal,Doctor,Normal,0,1,1
+M-0760,2025,Wawa,Purok 3,33,30-34,2,4,8,30.9,Over,Normal,0,Complete,0,Mid,7,0,13,Vaginal,Doctor,Normal,0,1,0
+M-0761,2024,Del Monte,Purok 4,32,30-34,0,2,19,23.2,Normal,Normal,0,None,0,Near,6,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0762,2021,Poblacion,Purok 5,26,25-29,1,2,15,23.2,Normal,Normal,0,Partial,0,Mid,5,1,-25,Vaginal,Midwife,Normal,0,1,1
+M-0763,2023,Bayugan Road,Purok 2,33,30-34,3,5,22,29.6,Over,Normal,0,Complete,0,Mid,7,0,23,Cesarean,Midwife,Normal,0,0,0
+M-0764,2021,Tagbayagan,Purok 1,33,30-34,4,6,10,21.5,Normal,Normal,0,Partial,0,Far,6,0,4,Cesarean,Midwife,Normal,0,0,0
+M-0765,2025,Wawa,Purok 5,32,30-34,2,3,13,22.4,Normal,Normal,0,Complete,0,Far,4,0,24,Vaginal,Midwife,Normal,0,1,0
+M-0766,2024,Libertad,Purok 1,30,30-34,1,3,9,21.6,Normal,Elevated,0,Complete,0,Near,9,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0767,2021,Poblacion,Purok 5,16,15-19,0,2,13,16.2,Under,Normal,1,Complete,0,Far,6,0,19,Vaginal,Midwife,Normal,0,0,0
+M-0768,2024,Poblacion,Purok 1,33,30-34,2,4,5,22.1,Normal,Normal,0,Complete,0,Near,9,0,7,Vaginal,Midwife,Normal,0,1,0
+M-0769,2024,Del Monte,Purok 2,18,15-19,0,1,15,14.5,Under,Normal,1,Complete,0,Near,7,0,2,Vaginal,Midwife,Normal,1,0,1
+M-0770,2021,Sagmone,Purok 5,18,15-19,0,1,13,15.1,Under,Normal,1,Complete,0,Far,5,0,22,Vaginal,Doctor,Normal,0,1,1
+M-0771,2021,Poblacion,Purok 1,28,25-29,1,3,12,28.0,Over,Normal,0,Partial,0,Far,8,0,15,Vaginal,Nurse,Normal,0,0,0
+M-0772,2022,Libertad,Purok 1,24,20-24,0,1,10,21.9,Normal,Elevated,0,Complete,0,Mid,5,0,22,Vaginal,Midwife,Low,0,0,0
+M-0773,2021,Sagmone,Purok 4,40,35+,2,3,8,22.6,Normal,Normal,0,Complete,0,Near,7,1,-3,Vaginal,Midwife,Normal,0,0,0
+M-0774,2023,Poblacion,Purok 1,33,30-34,7,8,15,24.1,Normal,Normal,0,Partial,0,Near,10,0,13,Vaginal,Doctor,Normal,0,0,0
+M-0775,2025,Poblacion,Purok 1,32,30-34,4,6,7,23.2,Normal,Normal,0,None,0,Far,7,0,0,Vaginal,Midwife,Normal,0,0,0
+M-0776,2021,Del Monte,Purok 4,28,25-29,1,2,14,24.0,Normal,Normal,0,Complete,0,Mid,10,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0777,2024,Libertad,Purok 5,33,30-34,3,5,21,28.2,Over,Normal,0,None,0,Mid,10,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0778,2023,Tagbayagan,Purok 4,29,25-29,3,4,19,29.8,Over,Elevated,0,Partial,0,Mid,8,0,26,Cesarean,Midwife,Normal,0,1,0
+M-0779,2025,Del Monte,Purok 5,31,30-34,3,4,5,24.4,Normal,Normal,0,Complete,0,Mid,8,0,16,Vaginal,Nurse,Normal,0,0,0
+M-0780,2023,Bayugan Road,Purok 3,34,30-34,1,2,10,21.5,Normal,High,0,Complete,0,Near,4,0,1,Vaginal,Nurse,Normal,0,0,1
+M-0781,2024,Wawa,Purok 4,25,25-29,1,3,14,21.8,Normal,Normal,0,Complete,0,Mid,7,1,-2,Vaginal,Midwife,Low,0,0,0
+M-0782,2025,Del Monte,Purok 5,29,25-29,0,1,12,19.8,Normal,Normal,0,Partial,0,Mid,7,0,25,Vaginal,Midwife,Low,0,0,0
+M-0783,2021,Bayugan Road,Purok 3,22,20-24,0,1,6,21.8,Normal,Elevated,0,Complete,0,Mid,7,0,0,Vaginal,Hilot,Normal,0,0,0
+M-0784,2022,Del Monte,Purok 1,25,25-29,0,2,14,20.7,Normal,Normal,0,Complete,0,Near,7,0,7,Vaginal,Doctor,Normal,0,0,0
+M-0785,2022,Poblacion,Purok 2,27,25-29,2,4,12,22.7,Normal,Elevated,0,Partial,0,Mid,6,0,5,Vaginal,Hilot,Normal,0,0,1
+M-0786,2021,Bayugan Road,Purok 4,28,25-29,7,8,21,21.6,Normal,Normal,0,Complete,0,Mid,10,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0787,2024,Sagmone,Purok 5,39,35+,6,7,11,24.0,Normal,High,0,Complete,0,Near,9,0,33,Vaginal,Midwife,Low,0,0,0
+M-0788,2021,Wawa,Purok 4,32,30-34,6,8,17,25.0,Over,Normal,0,Partial,0,Near,7,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0789,2022,Libertad,Purok 3,20,20-24,0,1,6,19.1,Normal,Normal,0,None,0,Mid,10,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0790,2021,Tagbayagan,Purok 2,19,15-19,0,1,7,16.1,Under,Normal,0,Partial,1,Far,5,0,22,Vaginal,Nurse,Normal,0,0,1
+M-0791,2024,Sagmone,Purok 4,28,25-29,0,1,15,22.0,Normal,Normal,0,Complete,0,Mid,8,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0792,2024,Poblacion,Purok 5,38,35+,4,6,17,24.3,Normal,Normal,1,Complete,0,Near,8,0,4,Vaginal,Doctor,Normal,0,0,0
+M-0793,2023,Del Monte,Purok 2,15,15-19,0,1,8,20.3,Normal,Normal,0,Complete,0,Far,6,0,9,Vaginal,Doctor,Normal,0,0,0
+M-0794,2023,Wawa,Purok 3,22,20-24,2,3,12,19.3,Normal,Normal,0,Complete,0,Far,8,0,8,Vaginal,Nurse,Normal,0,0,0
+M-0795,2023,Poblacion,Purok 3,25,25-29,1,2,6,20.4,Normal,Elevated,0,Complete,0,Near,8,0,1,Vaginal,Doctor,Normal,0,0,0
+M-0796,2021,Wawa,Purok 2,35,35+,3,5,11,29.0,Over,Normal,0,None,0,Near,7,0,24,Vaginal,Midwife,Normal,0,1,0
+M-0797,2022,Libertad,Purok 3,33,30-34,2,4,16,28.0,Over,Normal,0,Partial,0,Far,5,1,-17,Vaginal,Midwife,Normal,0,0,0
+M-0798,2025,Bayugan Road,Purok 1,34,30-34,2,4,10,25.1,Over,High,0,Complete,0,Mid,8,0,19,Vaginal,Doctor,Normal,0,0,0
+M-0799,2021,Tagbayagan,Purok 3,27,25-29,1,2,11,21.0,Normal,Normal,0,Complete,0,Near,9,0,19,Vaginal,Nurse,Normal,0,0,0
+M-0800,2024,Tagbayagan,Purok 1,24,20-24,1,2,7,17.0,Under,Normal,0,Complete,0,Mid,7,0,26,Vaginal,Doctor,Low,0,0,0
+M-0801,2021,Poblacion,Purok 3,15,15-19,0,1,9,17.9,Under,Normal,1,Complete,0,Mid,4,1,-26,Cesarean,Doctor,Normal,0,0,1
+M-0802,2021,Poblacion,Purok 5,30,30-34,4,6,20,30.0,Over,Normal,1,Partial,0,Near,10,0,19,Vaginal,Nurse,Normal,0,0,0
+M-0803,2022,Libertad,Purok 1,37,35+,2,4,12,22.4,Normal,Normal,0,Complete,0,Near,10,0,29,Vaginal,Midwife,Normal,1,0,0
+M-0804,2022,Wawa,Purok 2,28,25-29,2,3,7,27.7,Over,Normal,0,Partial,0,Near,5,0,19,Vaginal,Midwife,Normal,0,0,0
+M-0805,2022,Poblacion,Purok 4,27,25-29,0,2,11,23.7,Normal,Normal,0,Complete,0,Far,9,0,0,Vaginal,Nurse,Normal,1,0,0
+M-0806,2025,Libertad,Purok 5,21,20-24,0,2,5,14.5,Under,Normal,0,Complete,0,Far,4,0,30,Vaginal,Doctor,Normal,0,0,1
+M-0807,2025,Maligaya,Purok 5,19,15-19,0,2,7,15.1,Under,Normal,0,None,0,Far,5,0,26,Vaginal,Nurse,Normal,0,0,1
+M-0808,2024,Libertad,Purok 1,15,15-19,2,3,18,21.6,Normal,Normal,0,Complete,0,Near,8,0,14,Vaginal,Midwife,Normal,0,0,1
+M-0809,2021,Sagmone,Purok 2,21,20-24,0,2,11,20.6,Normal,Normal,0,Complete,0,Near,8,0,13,Vaginal,Doctor,Normal,1,0,1
+M-0810,2025,Poblacion,Purok 5,25,25-29,0,1,21,17.0,Under,Normal,1,Partial,0,Far,6,0,31,Vaginal,Midwife,Normal,0,1,1
+M-0811,2025,Libertad,Purok 3,23,20-24,1,2,12,19.7,Normal,Normal,0,Complete,0,Near,8,0,14,Vaginal,Midwife,Normal,0,0,0
+M-0812,2021,Wawa,Purok 5,25,25-29,4,5,12,28.9,Over,High,0,Complete,0,Near,6,0,13,Vaginal,Midwife,Normal,0,1,0
+M-0813,2022,Tagbayagan,Purok 1,29,25-29,2,4,15,21.7,Normal,Normal,0,Complete,0,Near,5,0,25,Vaginal,Doctor,Low,0,0,0
+M-0814,2024,Poblacion,Purok 1,25,25-29,2,4,5,23.0,Normal,Normal,0,Complete,0,Mid,9,0,11,Vaginal,Midwife,Normal,0,0,0
+M-0815,2021,Maligaya,Purok 2,22,20-24,0,1,13,17.9,Under,Normal,1,Complete,0,Far,6,1,-10,Vaginal,Midwife,Normal,0,0,1
+M-0816,2021,Maligaya,Purok 1,26,25-29,2,3,12,22.4,Normal,Normal,0,Complete,0,Mid,7,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0817,2024,Del Monte,Purok 5,37,35+,3,5,19,21.4,Normal,High,1,Partial,0,Mid,5,0,7,Vaginal,Midwife,Normal,0,0,1
+M-0818,2022,Maligaya,Purok 5,32,30-34,1,3,16,29.4,Over,High,0,Partial,0,Near,7,0,0,Vaginal,Doctor,Normal,0,0,0
+M-0819,2023,Tagbayagan,Purok 2,38,35+,2,3,7,23.4,Normal,Normal,0,Complete,0,Far,6,0,11,Vaginal,Doctor,Normal,0,0,0
+M-0820,2024,Tagbayagan,Purok 1,32,30-34,0,1,18,21.7,Normal,Elevated,0,Complete,0,Mid,10,0,6,Vaginal,Doctor,Low,0,0,0
+M-0821,2023,Tagbayagan,Purok 1,39,35+,7,8,11,25.9,Over,Elevated,0,Complete,0,Near,8,0,12,Vaginal,Midwife,Normal,0,1,0
+M-0822,2024,Maligaya,Purok 2,15,15-19,0,1,8,16.2,Under,Normal,0,Complete,0,Far,4,1,-3,Vaginal,Midwife,Normal,0,0,1
+M-0823,2021,Poblacion,Purok 4,26,25-29,1,3,13,24.4,Normal,Normal,0,Complete,0,Mid,10,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0824,2021,Wawa,Purok 5,29,25-29,0,1,11,24.6,Normal,Normal,0,Partial,0,Near,6,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0825,2022,Bayugan Road,Purok 3,29,25-29,2,4,19,23.4,Normal,Normal,0,Complete,0,Near,9,0,9,Cesarean,Nurse,Normal,0,0,0
+M-0826,2022,Libertad,Purok 5,30,30-34,1,3,14,26.7,Over,High,0,Complete,0,Near,6,1,-7,Vaginal,Midwife,Low,0,0,0
+M-0827,2022,Wawa,Purok 5,35,35+,3,5,13,24.6,Normal,Normal,0,Partial,0,Near,8,0,5,Vaginal,Nurse,Normal,0,0,0
+M-0828,2024,Poblacion,Purok 4,34,30-34,0,2,16,30.4,Over,High,0,Partial,0,Far,7,0,0,Cesarean,Midwife,Low,0,0,0
+M-0829,2021,Poblacion,Purok 1,27,25-29,0,1,17,17.7,Under,Normal,0,Complete,0,Mid,9,1,-18,Vaginal,Doctor,Normal,0,0,0
+M-0830,2021,Poblacion,Purok 5,23,20-24,2,3,16,20.7,Normal,Normal,0,Complete,0,Near,8,0,5,Vaginal,Doctor,Normal,0,0,0
+M-0831,2022,Maligaya,Purok 5,29,25-29,3,5,18,30.6,Over,Normal,1,None,0,Near,7,0,29,Vaginal,Doctor,Normal,0,0,0
+M-0832,2022,Poblacion,Purok 3,35,35+,4,6,15,22.4,Normal,Normal,0,Complete,0,Near,8,0,10,Vaginal,Doctor,Normal,0,0,0
+M-0833,2021,Tagbayagan,Purok 3,17,15-19,0,2,13,16.7,Under,Normal,0,Partial,0,Far,3,0,15,Vaginal,Midwife,Normal,1,0,1
+M-0834,2021,Sagmone,Purok 4,22,20-24,1,2,18,22.9,Normal,Normal,0,Partial,0,Mid,9,0,10,Vaginal,Doctor,Normal,0,0,0
+M-0835,2023,Wawa,Purok 3,16,15-19,2,4,12,20.0,Normal,Normal,0,Complete,0,Mid,8,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0836,2021,Tagbayagan,Purok 2,24,20-24,2,3,12,21.8,Normal,High,0,Complete,0,Near,9,0,3,Vaginal,Doctor,Normal,0,0,0
+M-0837,2021,Wawa,Purok 4,32,30-34,1,2,20,30.5,Over,Normal,0,Complete,0,Far,6,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0838,2025,Maligaya,Purok 4,23,20-24,2,4,19,22.4,Normal,Normal,0,Complete,0,Mid,8,0,6,Vaginal,Midwife,Normal,1,0,0
+M-0839,2021,Bayugan Road,Purok 1,42,35+,6,7,12,26.2,Over,Elevated,1,Complete,0,Near,8,0,13,Vaginal,Nurse,Normal,0,0,1
+M-0840,2021,Tagbayagan,Purok 4,36,35+,0,1,10,26.0,Over,Normal,0,Partial,1,Far,8,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0841,2021,Maligaya,Purok 1,40,35+,2,3,19,24.0,Normal,Normal,0,Partial,0,Near,10,0,14,Vaginal,Midwife,Normal,0,1,0
+M-0842,2023,Poblacion,Purok 3,19,15-19,0,1,16,14.5,Under,Normal,1,None,0,Mid,6,0,24,Vaginal,Midwife,Normal,0,0,1
+M-0843,2024,Libertad,Purok 1,28,25-29,0,2,13,20.0,Normal,High,0,None,0,Near,10,0,2,Vaginal,Doctor,Normal,0,0,0
+M-0844,2024,Tagbayagan,Purok 5,32,30-34,2,4,11,29.9,Over,High,0,Partial,0,Far,6,1,-22,Vaginal,Doctor,Normal,0,0,0
+M-0845,2024,Wawa,Purok 4,40,35+,2,4,13,21.2,Normal,Normal,0,Complete,0,Near,8,0,26,Vaginal,Nurse,Normal,1,0,0
+M-0846,2021,Wawa,Purok 3,36,35+,4,5,12,23.4,Normal,High,0,Complete,0,Near,10,0,9,Vaginal,Doctor,Normal,0,1,0
+M-0847,2022,Poblacion,Purok 3,33,30-34,0,2,9,29.1,Over,High,0,Partial,0,Far,8,0,14,Vaginal,Midwife,Normal,0,1,0
+M-0848,2024,Tagbayagan,Purok 4,20,20-24,1,3,13,20.1,Normal,Normal,0,Complete,0,Far,6,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0849,2024,Tagbayagan,Purok 1,24,20-24,1,2,13,21.0,Normal,Normal,0,Complete,0,Near,6,0,17,Vaginal,Midwife,Normal,0,0,0
+M-0850,2022,Libertad,Purok 3,26,25-29,0,2,10,20.8,Normal,Normal,0,Complete,0,Mid,8,0,12,Vaginal,Doctor,Normal,0,0,0
+M-0851,2025,Tagbayagan,Purok 4,32,30-34,2,4,16,21.9,Normal,Normal,0,Complete,0,Near,7,0,30,Vaginal,Hilot,Normal,0,0,0
+M-0852,2025,Tagbayagan,Purok 2,18,15-19,1,3,18,18.1,Under,Normal,1,Complete,0,Far,9,1,-20,Vaginal,Midwife,Normal,0,0,0
+M-0853,2024,Del Monte,Purok 3,26,25-29,0,2,16,21.7,Normal,Normal,0,Partial,0,Near,9,0,28,Vaginal,Midwife,Low,0,0,0
+M-0854,2024,Poblacion,Purok 2,40,35+,4,6,11,25.9,Over,Normal,0,Complete,0,Near,7,0,31,Vaginal,Doctor,Normal,0,0,0
+M-0855,2025,Del Monte,Purok 1,29,25-29,0,2,15,20.6,Normal,Normal,0,Complete,0,Mid,6,0,29,Vaginal,Doctor,Normal,0,0,0
+M-0856,2024,Maligaya,Purok 5,19,15-19,0,2,12,17.7,Under,Normal,0,Complete,0,Far,3,0,26,Vaginal,Doctor,Normal,0,1,1
+M-0857,2023,Poblacion,Purok 3,17,15-19,2,4,6,22.8,Normal,Normal,0,Complete,0,Near,7,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0858,2022,Poblacion,Purok 2,27,25-29,0,1,15,21.3,Normal,Normal,0,Complete,0,Mid,8,0,16,Vaginal,Midwife,Normal,0,1,0
+M-0859,2022,Libertad,Purok 2,15,15-19,0,2,13,19.0,Normal,Normal,1,Complete,0,Far,8,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0860,2025,Sagmone,Purok 4,23,20-24,0,2,24,17.8,Under,Normal,0,Complete,0,Near,6,0,4,Cesarean,Midwife,Normal,0,0,0
+M-0861,2022,Sagmone,Purok 1,19,15-19,0,1,19,18.9,Normal,Elevated,0,Partial,0,Far,10,0,13,Vaginal,Doctor,Low,0,0,0
+M-0862,2024,Libertad,Purok 3,39,35+,4,6,15,24.3,Normal,Normal,0,Complete,0,Mid,6,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0863,2023,Sagmone,Purok 2,16,15-19,1,3,13,18.2,Under,Normal,1,None,0,Far,4,0,0,Cesarean,Midwife,Normal,0,0,0
+M-0864,2022,Libertad,Purok 5,26,25-29,3,5,13,27.4,Over,High,1,Partial,0,Near,9,1,-18,Vaginal,Hilot,Low,0,0,1
+M-0865,2023,Poblacion,Purok 4,37,35+,4,6,7,22.9,Normal,Normal,0,Complete,0,Mid,10,0,34,Vaginal,Doctor,Normal,0,1,0
+M-0866,2021,Tagbayagan,Purok 4,25,25-29,0,1,5,24.2,Normal,Normal,0,Complete,0,Near,8,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0867,2024,Del Monte,Purok 1,29,25-29,4,6,8,29.6,Over,Normal,0,Complete,0,Near,9,0,3,Cesarean,Nurse,Normal,0,0,0
+M-0868,2021,Maligaya,Purok 1,19,15-19,0,2,12,15.7,Under,Elevated,1,Partial,0,Mid,9,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0869,2021,Tagbayagan,Purok 3,34,30-34,4,5,5,22.3,Normal,Normal,0,Partial,0,Mid,8,0,6,Vaginal,Doctor,Normal,0,0,0
+M-0870,2022,Libertad,Purok 2,34,30-34,2,4,10,24.2,Normal,Normal,0,Partial,1,Mid,6,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0871,2023,Poblacion,Purok 4,28,25-29,1,2,11,21.0,Normal,Normal,1,None,0,Near,4,1,-22,Vaginal,Nurse,Normal,0,0,0
+M-0872,2022,Maligaya,Purok 4,39,35+,7,8,11,25.7,Over,Normal,0,Complete,0,Mid,7,0,24,Cesarean,Midwife,Normal,0,0,0
+M-0873,2025,Poblacion,Purok 2,41,35+,4,6,9,23.8,Normal,Normal,1,Partial,0,Mid,9,0,4,Vaginal,Midwife,Normal,0,1,1
+M-0874,2025,Bayugan Road,Purok 1,18,15-19,0,2,10,17.7,Under,Normal,1,Complete,0,Mid,9,0,6,Vaginal,Hilot,Normal,0,1,1
+M-0875,2022,Poblacion,Purok 2,18,15-19,2,4,20,16.6,Under,Normal,0,Partial,0,Mid,8,1,-6,Vaginal,Doctor,Normal,0,0,0
+M-0876,2025,Libertad,Purok 3,30,30-34,4,5,15,27.8,Over,Normal,0,Complete,0,Near,6,0,21,Vaginal,Midwife,Low,0,0,0
+M-0877,2021,Sagmone,Purok 2,34,30-34,1,3,9,29.1,Over,High,0,Partial,0,Far,7,0,34,Vaginal,Midwife,Normal,1,0,0
+M-0878,2021,Wawa,Purok 2,15,15-19,0,1,12,18.3,Under,Normal,0,Complete,0,Near,7,0,8,Vaginal,Midwife,Normal,0,0,1
+M-0879,2022,Libertad,Purok 2,24,20-24,1,3,12,23.7,Normal,Normal,0,Complete,0,Mid,9,1,-15,Cesarean,Midwife,Normal,0,1,0
+M-0880,2025,Sagmone,Purok 1,34,30-34,4,6,9,23.6,Normal,Normal,0,Complete,1,Near,4,0,18,Vaginal,Doctor,Normal,0,0,0
+M-0881,2023,Sagmone,Purok 4,36,35+,5,7,9,28.2,Over,Normal,0,None,0,Near,10,1,-18,Vaginal,Midwife,Normal,0,1,0
+M-0882,2024,Poblacion,Purok 5,21,20-24,1,2,17,15.1,Under,Normal,1,Complete,0,Far,6,0,21,Vaginal,Nurse,Normal,0,1,1
+M-0883,2024,Poblacion,Purok 5,33,30-34,2,4,10,28.1,Over,Normal,0,Complete,0,Far,6,0,8,Vaginal,Doctor,Normal,0,0,0
+M-0884,2023,Sagmone,Purok 5,33,30-34,2,3,7,26.2,Over,High,0,Complete,0,Far,5,0,21,Vaginal,Nurse,Normal,0,0,0
+M-0885,2025,Poblacion,Purok 4,18,15-19,0,2,12,14.5,Under,Elevated,0,Complete,0,Far,8,0,32,Cesarean,Doctor,Normal,0,0,0
+M-0886,2025,Poblacion,Purok 4,19,15-19,0,1,13,15.5,Under,Normal,0,Partial,1,Far,5,0,23,Vaginal,Midwife,Normal,1,0,1
+M-0887,2023,Maligaya,Purok 1,27,25-29,1,3,5,31.2,Over,Normal,0,None,0,Near,8,0,25,Vaginal,Doctor,Normal,0,0,0
+M-0888,2024,Wawa,Purok 2,15,15-19,0,1,12,17.0,Under,Normal,0,Partial,0,Far,5,1,-29,Vaginal,Midwife,Normal,0,1,1
+M-0889,2024,Del Monte,Purok 4,25,25-29,0,2,16,22.4,Normal,Elevated,0,Partial,0,Near,8,0,31,Vaginal,Midwife,Normal,1,0,0
+M-0890,2023,Libertad,Purok 5,32,30-34,0,2,14,27.6,Over,Normal,0,Complete,0,Mid,9,0,24,Cesarean,Nurse,Low,0,1,0
+M-0891,2021,Del Monte,Purok 5,29,25-29,1,2,22,18.8,Normal,Normal,0,Complete,0,Near,9,0,21,Vaginal,Doctor,Normal,0,0,0
+M-0892,2022,Maligaya,Purok 4,41,35+,2,4,18,25.7,Over,High,0,Complete,0,Near,6,0,5,Cesarean,Midwife,Low,0,0,1
+M-0893,2025,Bayugan Road,Purok 1,30,30-34,0,1,19,18.1,Under,Normal,0,Partial,0,Near,8,1,-17,Vaginal,Midwife,Normal,0,0,0
+M-0894,2022,Poblacion,Purok 5,15,15-19,0,2,25,16.5,Under,Normal,0,Complete,0,Far,7,1,-5,Vaginal,Midwife,Normal,1,0,1
+M-0895,2024,Tagbayagan,Purok 2,30,30-34,4,5,15,28.4,Over,High,0,Partial,0,Mid,5,0,21,Cesarean,Doctor,Normal,0,0,0
+M-0896,2025,Maligaya,Purok 1,38,35+,5,6,13,24.4,Normal,High,1,Complete,0,Far,3,0,4,Cesarean,Midwife,Normal,0,1,1
+M-0897,2024,Del Monte,Purok 4,27,25-29,0,1,16,16.2,Under,Elevated,1,Complete,0,Far,4,0,1,Vaginal,Nurse,Normal,0,0,1
+M-0898,2022,Wawa,Purok 1,41,35+,4,6,9,20.7,Normal,Normal,0,Complete,0,Far,5,0,16,Vaginal,Doctor,Normal,0,1,0
+M-0899,2025,Sagmone,Purok 2,35,35+,0,2,12,27.1,Over,Normal,1,Partial,0,Near,7,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0900,2021,Del Monte,Purok 4,17,15-19,1,3,9,16.2,Under,Normal,1,Partial,0,Far,6,0,13,Vaginal,Doctor,Normal,1,0,1
+M-0901,2024,Sagmone,Purok 5,28,25-29,2,3,14,27.1,Over,Normal,0,Complete,0,Near,8,1,-19,Cesarean,Nurse,Normal,0,1,0
+M-0902,2022,Tagbayagan,Purok 5,28,25-29,0,2,9,23.7,Normal,Normal,0,Partial,0,Mid,5,0,33,Vaginal,Nurse,Normal,1,0,0
+M-0903,2024,Bayugan Road,Purok 1,27,25-29,3,4,9,26.3,Over,High,0,Partial,0,Far,6,0,31,Vaginal,Midwife,Normal,0,0,0
+M-0904,2023,Libertad,Purok 1,30,30-34,2,3,14,29.0,Over,High,0,Complete,0,Near,8,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0905,2023,Tagbayagan,Purok 5,31,30-34,0,1,11,28.8,Over,Normal,0,Partial,0,Near,8,0,25,Vaginal,Doctor,Normal,0,0,0
+M-0906,2022,Sagmone,Purok 2,36,35+,4,5,5,30.2,Over,High,1,Complete,0,Far,7,0,3,Vaginal,Nurse,Normal,0,0,0
+M-0907,2023,Del Monte,Purok 1,17,15-19,0,2,5,17.3,Under,Normal,0,Complete,0,Far,5,0,2,Vaginal,Hilot,Normal,0,1,1
+M-0908,2025,Maligaya,Purok 3,17,15-19,1,3,7,23.4,Normal,Normal,0,Complete,0,Mid,8,0,24,Cesarean,Midwife,Normal,0,0,0
+M-0909,2025,Maligaya,Purok 4,27,25-29,1,3,8,21.7,Normal,Normal,0,Complete,0,Mid,6,0,28,Vaginal,Doctor,Low,1,0,0
+M-0910,2023,Wawa,Purok 5,23,20-24,0,2,14,22.8,Normal,Normal,0,Complete,0,Far,6,0,6,Cesarean,Midwife,Normal,0,0,0
+M-0911,2025,Sagmone,Purok 3,31,30-34,3,5,13,25.8,Over,High,0,Complete,0,Mid,7,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0912,2025,Bayugan Road,Purok 4,31,30-34,6,7,17,23.8,Normal,High,0,Complete,0,Near,8,0,10,Vaginal,Midwife,Normal,1,0,0
+M-0913,2024,Del Monte,Purok 3,24,20-24,1,2,15,22.7,Normal,Normal,0,Partial,0,Near,9,0,3,Vaginal,Midwife,Normal,1,1,0
+M-0914,2023,Sagmone,Purok 5,28,25-29,0,2,17,22.8,Normal,Normal,0,Partial,0,Mid,9,0,13,Vaginal,Doctor,Normal,0,0,0
+M-0915,2021,Sagmone,Purok 3,20,20-24,0,1,15,22.9,Normal,Normal,0,Complete,0,Near,9,0,15,Vaginal,Midwife,Normal,0,0,0
+M-0916,2023,Libertad,Purok 4,34,30-34,3,4,13,23.1,Normal,Normal,0,Complete,0,Near,7,0,27,Vaginal,Doctor,Normal,0,0,0
+M-0917,2022,Bayugan Road,Purok 5,38,35+,5,7,17,26.7,Over,Normal,0,Complete,0,Mid,10,0,30,Vaginal,Doctor,Normal,0,0,0
+M-0918,2021,Libertad,Purok 5,34,30-34,3,4,16,23.2,Normal,High,0,Partial,0,Near,9,1,-9,Vaginal,Midwife,Normal,0,0,0
+M-0919,2025,Del Monte,Purok 3,15,15-19,1,3,14,18.3,Under,High,1,Partial,0,Far,7,0,3,Vaginal,Doctor,Normal,0,0,0
+M-0920,2022,Wawa,Purok 3,21,20-24,1,3,18,18.6,Normal,Normal,1,Complete,0,Near,9,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0921,2024,Maligaya,Purok 3,29,25-29,1,3,5,25.1,Over,Elevated,0,Partial,0,Near,7,0,18,Vaginal,Midwife,Normal,0,1,0
+M-0922,2025,Maligaya,Purok 1,25,25-29,1,3,11,21.4,Normal,Normal,1,Complete,0,Mid,5,0,5,Vaginal,Hilot,Normal,0,1,0
+M-0923,2023,Del Monte,Purok 2,25,25-29,2,3,11,27.3,Over,High,0,None,0,Far,3,1,-14,Vaginal,Midwife,Low,0,0,1
+M-0924,2024,Sagmone,Purok 4,27,25-29,2,3,17,19.3,Normal,Normal,0,Complete,0,Near,9,0,2,Vaginal,Midwife,Normal,0,0,0
+M-0925,2024,Libertad,Purok 1,15,15-19,0,2,19,20.3,Normal,Normal,1,Complete,0,Far,7,0,16,Vaginal,Doctor,Normal,0,0,0
+M-0926,2023,Del Monte,Purok 4,19,15-19,0,2,5,18.3,Under,Normal,1,Complete,1,Near,6,0,28,Vaginal,Midwife,Normal,0,0,1
+M-0927,2025,Wawa,Purok 3,16,15-19,0,1,18,18.3,Under,Normal,1,Complete,0,Near,4,1,-6,Vaginal,Midwife,Low,1,1,1
+M-0928,2025,Del Monte,Purok 3,27,25-29,1,3,7,34.1,Over,Normal,0,Complete,0,Mid,5,0,10,Vaginal,Doctor,Normal,0,0,0
+M-0929,2022,Maligaya,Purok 5,17,15-19,1,3,7,18.1,Under,Normal,0,Complete,0,Near,10,0,6,Cesarean,Doctor,Normal,0,0,0
+M-0930,2025,Poblacion,Purok 2,24,20-24,1,2,11,19.7,Normal,Normal,0,Complete,0,Near,8,0,20,Vaginal,Doctor,Normal,0,0,0
+M-0931,2021,Wawa,Purok 4,29,25-29,2,4,11,28.1,Over,Normal,0,Partial,0,Mid,7,0,5,Vaginal,Nurse,Normal,0,0,0
+M-0932,2021,Maligaya,Purok 4,33,30-34,2,4,5,26.7,Over,High,0,Partial,0,Far,5,0,34,Vaginal,Midwife,Normal,0,0,0
+M-0933,2023,Wawa,Purok 5,35,35+,3,5,15,23.3,Normal,Normal,0,Complete,0,Mid,10,0,11,Cesarean,Midwife,Normal,0,1,0
+M-0934,2024,Bayugan Road,Purok 5,22,20-24,0,2,15,16.8,Under,Normal,1,Partial,0,Near,9,0,6,Vaginal,Midwife,Normal,0,0,0
+M-0935,2023,Poblacion,Purok 3,19,15-19,0,2,17,16.4,Under,Normal,1,Complete,0,Far,3,0,8,Vaginal,Midwife,Normal,0,0,1
+M-0936,2024,Bayugan Road,Purok 2,16,15-19,0,2,10,15.0,Under,Normal,0,None,0,Far,8,0,13,Vaginal,Hilot,Normal,0,0,0
+M-0937,2022,Sagmone,Purok 4,16,15-19,0,1,12,20.4,Normal,Normal,0,Complete,0,Near,8,0,25,Vaginal,Doctor,Normal,0,0,0
+M-0938,2025,Del Monte,Purok 5,20,20-24,1,3,12,22.5,Normal,Elevated,0,Partial,0,Near,7,0,30,Vaginal,Midwife,Normal,0,0,0
+M-0939,2025,Tagbayagan,Purok 2,32,30-34,5,7,20,28.1,Over,High,0,None,0,Mid,8,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0940,2021,Sagmone,Purok 2,24,20-24,2,4,5,23.4,Normal,Elevated,0,Partial,0,Near,7,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0941,2023,Del Monte,Purok 3,17,15-19,2,4,8,22.8,Normal,Normal,0,Partial,0,Near,6,1,-25,Vaginal,Doctor,Normal,0,0,0
+M-0942,2022,Libertad,Purok 1,17,15-19,0,1,12,18.0,Under,Normal,0,Complete,0,Mid,9,0,32,Vaginal,Midwife,Normal,0,0,0
+M-0943,2024,Wawa,Purok 2,22,20-24,3,4,7,23.2,Normal,Normal,0,Partial,0,Near,8,0,34,Vaginal,Nurse,Normal,0,0,0
+M-0944,2023,Del Monte,Purok 1,30,30-34,0,1,11,22.2,Normal,High,0,Complete,0,Near,9,0,22,Vaginal,Midwife,Normal,1,0,0
+M-0945,2022,Maligaya,Purok 4,26,25-29,0,2,11,29.7,Over,Normal,0,Complete,0,Near,8,0,27,Vaginal,Midwife,Normal,0,0,0
+M-0946,2022,Del Monte,Purok 3,26,25-29,3,5,9,29.9,Over,High,1,None,0,Near,7,0,10,Vaginal,Nurse,Normal,0,0,1
+M-0947,2022,Tagbayagan,Purok 4,40,35+,4,5,12,24.3,Normal,Normal,0,Complete,0,Near,5,1,-8,Vaginal,Nurse,Normal,0,0,0
+M-0948,2021,Maligaya,Purok 1,23,20-24,1,3,15,17.1,Under,Normal,0,Complete,0,Near,7,0,28,Vaginal,Midwife,Normal,0,0,0
+M-0949,2021,Wawa,Purok 3,34,30-34,4,5,11,26.8,Over,Normal,0,None,1,Near,9,0,14,Vaginal,Midwife,Low,0,0,0
+M-0950,2024,Sagmone,Purok 4,34,30-34,5,6,10,23.1,Normal,Normal,0,Complete,0,Mid,6,0,26,Vaginal,Nurse,Normal,0,1,0
+M-0951,2025,Sagmone,Purok 4,33,30-34,0,2,11,29.2,Over,Normal,0,Complete,0,Mid,9,0,30,Vaginal,Doctor,Normal,0,1,0
+M-0952,2023,Bayugan Road,Purok 4,29,25-29,5,6,12,24.7,Normal,Normal,0,Complete,0,Far,4,0,32,Vaginal,Doctor,Normal,0,0,0
+M-0953,2025,Wawa,Purok 1,19,15-19,0,2,5,20.9,Normal,Normal,0,Partial,0,Near,8,1,-28,Vaginal,Doctor,Normal,0,0,0
+M-0954,2021,Poblacion,Purok 3,24,20-24,2,4,14,20.5,Normal,Normal,0,Partial,0,Mid,10,0,16,Vaginal,Nurse,Normal,0,0,0
+M-0955,2025,Bayugan Road,Purok 3,23,20-24,0,1,10,16.9,Under,Normal,1,Complete,0,Far,6,0,13,Vaginal,Doctor,Normal,1,1,1
+M-0956,2023,Del Monte,Purok 5,35,35+,1,2,18,23.1,Normal,Normal,0,Partial,0,Mid,3,0,17,Vaginal,Midwife,Normal,0,0,1
+M-0957,2024,Del Monte,Purok 4,25,25-29,2,3,15,19.4,Normal,Elevated,0,Complete,0,Near,9,1,-17,Vaginal,Midwife,Normal,0,0,0
+M-0958,2021,Del Monte,Purok 5,29,25-29,1,2,17,20.8,Normal,Normal,0,Partial,0,Near,10,0,11,Vaginal,Doctor,Normal,0,0,0
+M-0959,2024,Maligaya,Purok 1,43,35+,7,9,7,24.5,Normal,Normal,0,Partial,0,Near,10,0,8,Cesarean,Midwife,Normal,0,0,1
+M-0960,2022,Maligaya,Purok 3,34,30-34,2,4,10,26.3,Over,Normal,0,None,0,Mid,9,0,9,Vaginal,Midwife,Normal,0,0,0
+M-0961,2025,Poblacion,Purok 4,25,25-29,0,2,6,23.0,Normal,Normal,0,Complete,0,Near,6,0,26,Vaginal,Doctor,Normal,0,0,0
+M-0962,2024,Sagmone,Purok 1,24,20-24,0,2,9,14.5,Under,Elevated,0,Complete,0,Far,7,0,34,Vaginal,Midwife,Normal,0,0,0
+M-0963,2025,Bayugan Road,Purok 4,26,25-29,2,4,18,29.7,Over,High,0,Complete,0,Mid,10,0,3,Vaginal,Hilot,Normal,0,0,0
+M-0964,2025,Sagmone,Purok 2,22,20-24,2,4,19,16.5,Under,Normal,1,Complete,0,Far,4,0,34,Vaginal,Midwife,Low,0,1,1
+M-0965,2024,Sagmone,Purok 1,15,15-19,0,2,7,18.3,Under,Elevated,0,Complete,0,Far,8,0,1,Vaginal,Doctor,Normal,0,0,0
+M-0966,2022,Libertad,Purok 4,25,25-29,2,4,10,22.0,Normal,Normal,0,Complete,0,Near,7,0,18,Vaginal,Doctor,Normal,0,1,0
+M-0967,2022,Sagmone,Purok 3,24,20-24,1,3,12,21.7,Normal,Normal,0,Complete,0,Mid,9,0,4,Vaginal,Midwife,Normal,0,0,0
+M-0968,2025,Libertad,Purok 3,22,20-24,1,2,15,21.8,Normal,Normal,0,None,0,Mid,4,0,33,Vaginal,Midwife,Normal,0,0,0
+M-0969,2024,Sagmone,Purok 2,33,30-34,3,4,5,24.0,Normal,Normal,0,Complete,1,Near,6,0,26,Vaginal,Midwife,Normal,0,0,0
+M-0970,2025,Libertad,Purok 4,32,30-34,0,2,5,30.9,Over,Normal,0,Complete,0,Mid,8,0,12,Vaginal,Doctor,Normal,0,0,0
+M-0971,2024,Sagmone,Purok 4,28,25-29,0,1,14,22.0,Normal,Normal,0,Partial,0,Mid,7,0,24,Cesarean,Doctor,Normal,0,0,0
+M-0972,2024,Bayugan Road,Purok 4,25,25-29,0,1,5,24.0,Normal,Normal,0,Complete,0,Mid,6,0,29,Vaginal,Midwife,Normal,0,0,0
+M-0973,2021,Maligaya,Purok 4,36,35+,4,5,10,25.7,Over,High,0,Complete,0,Mid,7,0,7,Vaginal,Midwife,Normal,0,0,0
+M-0974,2025,Tagbayagan,Purok 4,20,20-24,0,1,13,18.7,Normal,Normal,1,Complete,0,Mid,9,0,22,Vaginal,Hilot,Normal,0,0,0
+M-0975,2022,Bayugan Road,Purok 1,22,20-24,0,2,14,18.8,Normal,Normal,0,Complete,0,Near,8,0,10,Vaginal,Midwife,Normal,0,0,0
+M-0976,2022,Sagmone,Purok 1,38,35+,2,4,11,26.0,Over,Normal,0,Complete,0,Mid,8,1,-24,Vaginal,Nurse,Normal,1,0,0
+M-0977,2021,Maligaya,Purok 5,28,25-29,3,4,10,21.2,Normal,Normal,0,Partial,1,Mid,9,0,19,Vaginal,Midwife,Normal,0,0,0
+M-0978,2021,Del Monte,Purok 2,27,25-29,0,2,16,18.8,Normal,Normal,1,Complete,0,Near,7,1,-24,Vaginal,Midwife,Normal,0,0,0
+M-0979,2022,Sagmone,Purok 3,30,30-34,4,6,13,26.7,Over,High,0,Complete,1,Mid,8,0,22,Cesarean,Doctor,Normal,0,1,1
+M-0980,2025,Libertad,Purok 2,24,20-24,2,4,9,19.9,Normal,Normal,0,Complete,0,Near,6,0,22,Vaginal,Midwife,Normal,0,0,0
+M-0981,2025,Sagmone,Purok 5,33,30-34,1,3,12,32.1,Over,Normal,0,Complete,1,Mid,9,0,2,Cesarean,Nurse,Normal,0,0,1
+M-0982,2023,Bayugan Road,Purok 5,28,25-29,1,2,14,20.3,Normal,Normal,0,Complete,0,Near,10,0,29,Vaginal,Doctor,Normal,0,0,0
+M-0983,2022,Wawa,Purok 3,17,15-19,0,1,20,19.6,Normal,Normal,1,None,0,Mid,7,0,6,Vaginal,Doctor,Normal,0,0,0
+M-0984,2022,Sagmone,Purok 4,30,30-34,0,2,16,28.7,Over,Normal,0,Complete,0,Near,8,0,13,Vaginal,Doctor,Normal,0,0,0
+M-0985,2025,Tagbayagan,Purok 3,27,25-29,1,3,17,21.2,Normal,Normal,0,Complete,0,Near,8,0,17,Vaginal,Doctor,Normal,0,0,0
+M-0986,2021,Libertad,Purok 4,22,20-24,0,2,9,21.9,Normal,Normal,0,Complete,0,Near,9,0,29,Vaginal,Doctor,Normal,0,0,0
+M-0987,2021,Sagmone,Purok 5,35,35+,5,7,10,21.7,Normal,Normal,0,Partial,0,Far,8,0,22,Vaginal,Doctor,Normal,0,0,0
+M-0988,2021,Wawa,Purok 4,25,25-29,1,3,11,22.0,Normal,Normal,0,Partial,0,Mid,6,0,6,Vaginal,Nurse,Normal,0,0,0
+M-0989,2025,Maligaya,Purok 1,34,30-34,1,2,11,26.6,Over,High,0,Complete,0,Mid,9,1,-1,Vaginal,Doctor,Normal,0,0,0
+M-0990,2021,Wawa,Purok 3,23,20-24,0,2,7,21.3,Normal,Normal,0,Partial,0,Near,5,0,6,Cesarean,Midwife,Normal,0,0,0
+M-0991,2025,Tagbayagan,Purok 5,30,30-34,2,3,18,25.7,Over,Normal,1,Complete,0,Near,8,0,20,Vaginal,Midwife,Normal,0,0,0
+M-0992,2021,Sagmone,Purok 1,19,15-19,1,2,16,22.5,Normal,Normal,1,Partial,0,Mid,10,0,25,Vaginal,Midwife,Normal,0,0,0
+M-0993,2023,Libertad,Purok 2,21,20-24,0,1,11,19.3,Normal,Normal,0,Complete,0,Near,6,0,24,Vaginal,Midwife,Normal,0,0,0
+M-0994,2025,Sagmone,Purok 2,27,25-29,0,2,15,30.0,Over,Normal,0,Partial,0,Near,5,0,26,Vaginal,Midwife,Normal,0,0,0
+M-0995,2021,Bayugan Road,Purok 4,36,35+,4,5,13,24.0,Normal,Normal,0,Partial,0,Near,8,0,24,Vaginal,Midwife,Normal,0,1,0
+M-0996,2022,Tagbayagan,Purok 1,32,30-34,4,6,15,23.0,Normal,Elevated,0,Partial,0,Near,10,0,31,Cesarean,Midwife,Normal,0,0,0
+M-0997,2024,Maligaya,Purok 4,23,20-24,1,3,6,23.3,Normal,Elevated,0,Complete,1,Near,9,0,31,Vaginal,Nurse,Normal,0,1,0
+M-0998,2025,Bayugan Road,Purok 1,23,20-24,0,2,11,21.7,Normal,Normal,0,Partial,0,Mid,5,0,9,Vaginal,Doctor,Normal,0,0,0
+M-0999,2025,Sagmone,Purok 5,24,20-24,0,1,12,19.9,Normal,Normal,0,Partial,0,Near,5,0,10,Cesarean,Midwife,Low,0,0,0
+M-1000,2021,Tagbayagan,Purok 2,29,25-29,1,3,15,25.3,Over,Elevated,0,Complete,0,Far,7,0,1,Vaginal,Nurse,Normal,0,0,0
