@@ -131,7 +131,7 @@ table.risk td {padding:12px;font-size:1.4rem;border:1px solid #eee;}
 </style>
 <div class="topbar"><span style="font-size:18px;letter-spacing:0">Prenatal Risk Prioritization Dashboard &ndash; Rosario RHU</span><span style="font-weight:400">[User: authorized staff] &nbsp; [Export report]</span></div>
 """, unsafe_allow_html=True)
-st.caption("SYNTHETIC demonstration data - not real RHU records. Output is a screening aid, not a diagnosis.")
+st.caption("Maternal Health Risk Prioritization Decision Support Dashboard Using Clustering and Classification in Rosario, Agusan del Sur")
 
 bhw = view[view.tier == "High"].sort_values("priority", ascending=False)[["pseudo_id", "purok", "next_contact_days"]]
 st.sidebar.download_button("Print BHW list", to_csv_bytes(bhw), "bhw_followup_list.csv", "text/csv")
