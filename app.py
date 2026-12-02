@@ -13,7 +13,7 @@ from sklearn.tree import DecisionTreeClassifier
 from common import make_pdf, to_csv_bytes, suppress_small
 from rules import (PRED_NUM, PRED_CAT, LEAK, TARGET, priority_score, assign_tiers, risk_markers, suggested_action, recommended_interventions)
 
-st.set_page_config(page_title="Prenatal Risk Prioritization Dashboard - Rosario RHU", layout="wide")
+st.set_page_config(page_title="Maternal Health Risk Prioritization Decision Support Dashboard (Rosario RHU)", layout="wide")
 
 
 
